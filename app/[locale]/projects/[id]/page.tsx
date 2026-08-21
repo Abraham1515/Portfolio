@@ -9,6 +9,7 @@ import { locales } from '@/i18n'
 import ScreenshotGallery from '@/components/ScreenshotGallery'
 import AppDownloadButtons from '@/components/AppDownloadButtons'
 import PrivateGithubButton from '@/components/PrivateGithubButton'
+import GallerySlider from '@/components/GallerySlider'
 
 export function generateStaticParams() {
   return locales.flatMap((locale) =>
@@ -132,6 +133,11 @@ export default async function ProjectDetailPage({
         {/* Tags */}
         {project.tags && project.tags.length > 0 && (
           <div className="flex flex-wrap gap-2 mb-10">
+            {project.practice && (
+              <span className="px-3 py-1 rounded-full border border-border text-muted text-xs font-medium">
+                {tProjects('practice_tag')}
+              </span>
+            )}
             {project.tags.map((tag) => (
               <span
                 key={tag}
@@ -166,41 +172,12 @@ export default async function ProjectDetailPage({
 
         {/* Artistic / editorial images */}
         {gallery.length > 0 && (
-          <div className="mt-20">
-            {/* First image: full width, natural proportions */}
-            <div className="w-full rounded-2xl overflow-hidden border border-border mb-4">
-              <Image
-                src={gallery[0]}
-                alt={`${project.title} — visual 1`}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full h-auto"
-                unoptimized
-              />
-            </div>
-
-            {/* Remaining images: 3-column mosaic */}
-            {gallery.length > 1 && (
-              <div className="grid grid-cols-3 gap-4">
-                {gallery.slice(1).map((img, i) => (
-                  <div
-                    key={i}
-                    className="relative rounded-xl overflow-hidden border border-border"
-                    style={{ height: '220px' }}
-                  >
-                    <Image
-                      src={img}
-                      alt={`${project.title} — visual ${i + 2}`}
-                      fill
-                      className="object-cover hover:scale-105 transition-transform duration-500"
-                      unoptimized
-                    />
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
+          <GallerySlider
+            images={gallery}
+            title={project.title}
+            heading={t('gallery')}
+            hint={t('tap_to_enlarge')}
+          />
         )}
       </div>
     </div>

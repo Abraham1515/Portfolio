@@ -18,6 +18,8 @@ export interface Project {
   gallery?: string[]
   screenshots?: string[]
   hidden?: boolean
+  /** Small exercise built to practise a technology, not a shipped product */
+  practice?: boolean
   imageScale?: number
   ghLink?: string
   privateGithub?: boolean
@@ -30,6 +32,31 @@ export interface Project {
 
 export const projects: Project[] = [
   // ── Development ──────────────────────────────────────────────────────────────
+  {
+    id: 'empty-inbox',
+    title: 'Empty Inbox',
+    description:
+      'Office-sim game built in Godot, released under my own label, Torrevieja Videogame Studio. Coming to Steam for PC and Mac.',
+    category: 'development',
+    image: '/assets/Projects/empty-inbox/card.png',
+    heroImage: '/assets/Projects/empty-inbox/title-screen.png',
+    // Landscape captures, in the order the game reveals itself: the hook first,
+    // then the loop, then the scoring, and the quieter scenes last.
+    gallery: [
+      '/assets/Projects/empty-inbox/word-of-the-day.png',
+      '/assets/Projects/empty-inbox/inbox.png',
+      '/assets/Projects/empty-inbox/product-photo.png',
+      '/assets/Projects/empty-inbox/ask-marta.png',
+      '/assets/Projects/empty-inbox/urgent-post.png',
+      '/assets/Projects/empty-inbox/ask-felipe.png',
+      '/assets/Projects/empty-inbox/wrap-up.png',
+      '/assets/Projects/empty-inbox/mai-verdict.png',
+      '/assets/Projects/empty-inbox/day-score.png',
+      '/assets/Projects/empty-inbox/title-screen.png',
+    ],
+    demoLink: 'https://www.torreviejastudio.com/en/empty-inbox',
+    tags: ['Godot', 'Steam', 'PC', 'Mac'],
+  },
   {
     id: 'licencia-premium',
     title: 'Licencia de Armas',
@@ -163,6 +190,7 @@ export const projects: Project[] = [
     description:
       'Task list with a Windows 95 aesthetic, built with React.',
     category: 'development',
+    practice: true,
     image: '/assets/Projects/todo-app/screenshot.jpg',
     ghLink: 'https://github.com/Abraham1515/todo-app',
     demoLink: 'https://todo-app-ebon-three-25.vercel.app/',
@@ -174,6 +202,7 @@ export const projects: Project[] = [
     description:
       'Weather search app with a clean, modern interface, built with React.',
     category: 'development',
+    practice: true,
     image: '/assets/Projects/app-clima/screenshot.jpg',
     ghLink: 'https://github.com/Abraham1515/app-clima',
     demoLink: 'https://app-clima-beta-three.vercel.app/',

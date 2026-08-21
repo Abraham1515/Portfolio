@@ -6,7 +6,7 @@ import ProjectCard from '@/components/ProjectCard'
 import { projects } from '@/lib/projects'
 import type { ProjectCategory } from '@/lib/projects'
 
-type Filter = 'all' | ProjectCategory | 'react' | 'react-native' | 'flutter' | 'android'
+type Filter = 'all' | ProjectCategory | 'practice' | `tag:${string}`
 
 interface Props {
   heading: string
@@ -19,7 +19,20 @@ interface Props {
   filterRN: string
   filterFlutter: string
   filterAndroid: string
+  filterPractice: string
 }
+
+const visible = projects.filter((p) => !p.hidden)
+
+/** Tags that already have their own button in the main filter row */
+const primaryTags = ['React', 'React Native', 'Flutter', 'Android']
+
+/** Every other tag in use, so no technology is left without a filter */
+const secondaryTags = Array.from(
+  new Set(projects.flatMap((p) => p.tags ?? []))
+)
+  .filter((tag) => !primaryTags.includes(tag))
+  .sort((a, b) => a.localeCompare(b))
 
 export default function ProjectsClient({
   heading,
@@ -32,6 +45,7 @@ export default function ProjectsClient({
   filterRN,
   filterFlutter,
   filterAndroid,
+  filterPractice,
 }: Props) {
   const [active, setActive] = useState<Filter>('all')
   const locale = useLocale()
@@ -44,26 +58,22 @@ export default function ProjectsClient({
     { value: 'all', label: filterAll },
     { value: 'development', label: filterDev },
     { value: 'branding', label: filterDesign },
-    { value: 'react', label: filterReact },
-    { value: 'react-native', label: filterRN },
-    { value: 'flutter', label: filterFlutter },
-    { value: 'android', label: filterAndroid },
+    { value: 'tag:React', label: filterReact },
+    { value: 'tag:React Native', label: filterRN },
+    { value: 'tag:Flutter', label: filterFlutter },
+    { value: 'tag:Android', label: filterAndroid },
   ]
 
-  const visible = projects.filter((p) => !p.hidden)
-
+  // A tag filter searches every project, so picking a technology also surfaces
+  // the archived ones that only appear under that tag.
   const filtered =
     active === 'all'
       ? visible
-      : active === 'react'
-        ? visible.filter((p) => p.tags?.includes('React'))
-      : active === 'react-native'
-        ? visible.filter((p) => p.tags?.includes('React Native'))
-        : active === 'flutter'
-          ? visible.filter((p) => p.tags?.includes('Flutter'))
-          : active === 'android'
-            ? visible.filter((p) => p.tags?.includes('Android'))
-            : visible.filter((p) => p.category === active)
+      : active === 'practice'
+        ? projects.filter((p) => p.practice)
+        : active.startsWith('tag:')
+          ? projects.filter((p) => p.tags?.includes(active.slice(4)))
+          : visible.filter((p) => p.category === active)
 
   return (
     <section className="pt-32 pb-24 px-6 min-h-screen">
@@ -78,7 +88,7 @@ export default function ProjectsClient({
         </h1>
         <p className="text-muted text-lg mb-12 max-w-xl">{subheading}</p>
 
-        <div className="flex flex-wrap gap-2 mb-12">
+        <div className="flex flex-wrap gap-2 mb-3">
           {filters.map(({ value, label }) => (
             <button
               key={value}
@@ -92,6 +102,36 @@ export default function ProjectsClient({
               {label}
             </button>
           ))}
+        </div>
+
+        {/* Secondary row: the remaining technologies, in a smaller size */}
+        <div className="flex flex-wrap gap-1.5 mb-12">
+          <button
+            onClick={() => setActive('practice')}
+            className={`px-3 py-1 rounded-full text-xs font-medium transition-all duration-200 ${
+              active === 'practice'
+                ? 'bg-accent text-white'
+                : 'border border-border text-muted hover:border-accent hover:text-accent'
+            }`}
+          >
+            {filterPractice}
+          </button>
+          {secondaryTags.map((tag) => {
+            const value: Filter = `tag:${tag}`
+            return (
+              <button
+                key={tag}
+                onClick={() => setActive(value)}
+                className={`px-3 py-1 rounded-full text-xs font-medium transition-all duration-200 ${
+                  active === value
+                    ? 'bg-accent text-white'
+                    : 'border border-border text-muted hover:border-accent hover:text-accent'
+                }`}
+              >
+                {tag}
+              </button>
+            )
+          })}
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">

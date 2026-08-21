@@ -16,6 +16,7 @@ export default function ProjectsPage() {
       filterRN={t('filter_rn')}
       filterFlutter={t('filter_flutter')}
       filterAndroid={t('filter_android')}
+      filterPractice={t('practice_tag')}
     />
   )
 }

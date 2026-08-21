@@ -53,7 +53,12 @@ export default function ProjectCard({ project, href }: Props) {
             {project.category === 'development' ? t('category_development') : t('category_branding')}
           </span>
           {project.tags && (
-            <div className="flex gap-1">
+            <div className="flex flex-wrap justify-end gap-1">
+              {project.practice && (
+                <span className="text-xs text-muted bg-surface px-2 py-0.5 rounded-full border border-border">
+                  {t('practice_tag')}
+                </span>
+              )}
               {project.tags.map((tag) => (
                 <span
                   key={tag}

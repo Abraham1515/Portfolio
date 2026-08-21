@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import { createPortal } from 'react-dom'
 import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 
@@ -12,6 +13,10 @@ interface Props {
 export default function ScreenshotGallery({ screenshots, heading }: Props) {
   const t = useTranslations('project_detail')
   const [selected, setSelected] = useState<number | null>(null)
+  // Portalled to <body>: the project layout wraps this in a `relative z-10`
+  // container, which would otherwise trap the lightbox under the navbar.
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => setMounted(true), [])
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -50,9 +55,9 @@ export default function ScreenshotGallery({ screenshots, heading }: Props) {
       </div>
 
       {/* Lightbox */}
-      {selected !== null && (
+      {selected !== null && mounted && createPortal(
         <div
-          className="fixed inset-0 z-50 bg-bg/95 backdrop-blur-md flex items-center justify-center"
+          className="fixed inset-0 z-[60] bg-bg/95 backdrop-blur-md flex items-center justify-center"
           onClick={() => setSelected(null)}
         >
           {/* Prev */}
@@ -111,7 +116,8 @@ export default function ScreenshotGallery({ screenshots, heading }: Props) {
           <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-muted text-sm">
             {selected + 1} / {screenshots.length}
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </div>
   )
