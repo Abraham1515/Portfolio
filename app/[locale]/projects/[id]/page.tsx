@@ -4,12 +4,15 @@ import Link from 'next/link'
 import { getTranslations } from 'next-intl/server'
 import { AiFillGithub } from 'react-icons/ai'
 import { HiExternalLink } from 'react-icons/hi'
-import { projects } from '@/lib/projects'
+import { projects, projectCategories } from '@/lib/projects'
+import type { ProjectCategory } from '@/lib/projects'
 import { locales } from '@/i18n'
 import ScreenshotGallery from '@/components/ScreenshotGallery'
 import AppDownloadButtons from '@/components/AppDownloadButtons'
 import PrivateGithubButton from '@/components/PrivateGithubButton'
 import GallerySlider from '@/components/GallerySlider'
+import FigmaPrototype from '@/components/FigmaPrototype'
+import ProjectSections from '@/components/ProjectSections'
 
 export function generateStaticParams() {
   return locales.flatMap((locale) =>
@@ -33,6 +36,24 @@ export default async function ProjectDetailPage({
   const gallery = project.gallery ?? []
   const screenshots = project.screenshots ?? []
 
+  const categoryLabel: Record<ProjectCategory, string> = {
+    development: tProjects('category_development'),
+    'ux-ui': tProjects('category_uxui'),
+    branding: tProjects('category_branding'),
+  }
+
+  // Sections carry their own prototype, so the standalone one would duplicate it
+  const sections = project.sections ?? []
+  const tSections = await getTranslations('project_sections')
+  const sectionsWithCopy = sections.map((section) => ({
+    ...section,
+    copy: {
+      eyebrow: categoryLabel[section.kind],
+      title: tSections(`${project.id}.${section.key}.title`),
+      body: tSections(`${project.id}.${section.key}.body`),
+    },
+  }))
+
   return (
     <div className="min-h-screen pt-20">
       {/* Hero image */}
@@ -49,7 +70,11 @@ export default async function ProjectDetailPage({
       </div>
 
       {/* Content */}
-      <div className="max-w-4xl mx-auto px-6 -mt-16 relative z-10 pb-24">
+      <div
+        className={`${
+          sections.length > 0 ? 'max-w-6xl' : 'max-w-4xl'
+        } mx-auto px-6 -mt-16 relative z-10 pb-24`}
+      >
         {/* Back */}
         <Link
           href={backHref}
@@ -68,18 +93,26 @@ export default async function ProjectDetailPage({
 
         {/* Header */}
         <div className="mb-8">
-          <span className="text-accent text-xs font-semibold uppercase tracking-widest mb-3 block">
-            {project.category === 'development' ? tProjects('category_development') : tProjects('category_branding')}
-          </span>
+          <div className="flex flex-wrap items-center gap-2 mb-3">
+            {projectCategories(project).map((category, i) => (
+              <span key={category} className="flex items-center gap-2">
+                {i > 0 && <span className="text-border" aria-hidden>·</span>}
+                <span className="text-accent text-xs font-semibold uppercase tracking-widest">
+                  {categoryLabel[category]}
+                </span>
+              </span>
+            ))}
+          </div>
           <div className="flex items-center gap-4 mb-6">
             {project.logo && (
               <div className="flex-shrink-0">
                 <Image
                   src={project.logo}
                   alt={`${project.title} logo`}
-                  width={60}
-                  height={60}
-                  className="rounded-[15px]"
+                  width={0}
+                  height={0}
+                  sizes="120px"
+                  className="h-[60px] w-auto rounded-[15px]"
                   unoptimized
                 />
               </div>
@@ -153,9 +186,42 @@ export default async function ProjectDetailPage({
         <div className="border-t border-border mb-10" />
 
         {/* Description */}
-        <p className="text-muted text-lg leading-relaxed whitespace-pre-line">
+        <p className="text-muted text-lg leading-relaxed whitespace-pre-line max-w-3xl">
           {tContent(project.id)}
         </p>
+
+        {/* Case study, in a wider column so the screens can breathe */}
+        {sectionsWithCopy.length > 0 && (
+          <ProjectSections
+            sections={sectionsWithCopy}
+            siteUrl={project.siteUrl}
+            labels={{
+              paletteBrand: t('palette_brand'),
+              paletteSections: t('palette_sections'),
+              typography: t('typography'),
+              typeDisplay: t('type_display'),
+              typeBody: t('type_body'),
+              screens: t('screens'),
+              tapToEnlarge: t('tap_to_enlarge'),
+              prototype: t('prototype'),
+              prototypeHint: t('prototype_hint'),
+              prototypeFullscreen: t('prototype_fullscreen'),
+              prototypeOpen: t('prototype_open'),
+            }}
+          />
+        )}
+
+        {/* Interactive prototype — sections render their own */}
+        {project.figma && sections.length === 0 && (
+          <FigmaPrototype
+            url={project.figma.url}
+            aspect={project.figma.aspect}
+            heading={t('prototype')}
+            hint={t('prototype_hint')}
+            fullscreenLabel={t('prototype_fullscreen')}
+            openLabel={t('prototype_open')}
+          />
+        )}
 
         {/* Download buttons */}
         {project.downloads && project.downloads.length > 0 && (

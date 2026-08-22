@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { useLocale } from 'next-intl'
 import ProjectCard from '@/components/ProjectCard'
-import { projects } from '@/lib/projects'
+import { projects, hasCategory, hasDetailPage } from '@/lib/projects'
 import type { ProjectCategory } from '@/lib/projects'
 
 type Filter = 'all' | ProjectCategory | 'practice' | `tag:${string}`
@@ -13,6 +13,7 @@ interface Props {
   headingAccent: string
   subheading: string
   filterAll: string
+  filterUxui: string
   filterDev: string
   filterDesign: string
   filterReact: string
@@ -39,6 +40,7 @@ export default function ProjectsClient({
   headingAccent,
   subheading,
   filterAll,
+  filterUxui,
   filterDev,
   filterDesign,
   filterReact,
@@ -56,6 +58,7 @@ export default function ProjectsClient({
 
   const filters: { value: Filter; label: string }[] = [
     { value: 'all', label: filterAll },
+    { value: 'ux-ui', label: filterUxui },
     { value: 'development', label: filterDev },
     { value: 'branding', label: filterDesign },
     { value: 'tag:React', label: filterReact },
@@ -73,7 +76,7 @@ export default function ProjectsClient({
         ? projects.filter((p) => p.practice)
         : active.startsWith('tag:')
           ? projects.filter((p) => p.tags?.includes(active.slice(4)))
-          : visible.filter((p) => p.category === active)
+          : visible.filter((p) => hasCategory(p, active as ProjectCategory))
 
   return (
     <section className="pt-32 pb-24 px-6 min-h-screen">
@@ -139,7 +142,7 @@ export default function ProjectsClient({
             <ProjectCard
               key={project.id}
               project={project}
-              href={project.category === 'development' ? projectHref(project.id) : undefined}
+              href={hasDetailPage(project) ? projectHref(project.id) : undefined}
             />
           ))}
         </div>

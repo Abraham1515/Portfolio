@@ -5,7 +5,8 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { HiArrowRight } from 'react-icons/hi'
 import { useTranslations } from 'next-intl'
-import type { Project } from '@/lib/projects'
+import { projectCategories } from '@/lib/projects'
+import type { Project, ProjectCategory } from '@/lib/projects'
 
 interface Props {
   project: Project
@@ -16,6 +17,12 @@ export default function ProjectCard({ project, href }: Props) {
   const t = useTranslations('projects')
   const tContent = useTranslations('project_content')
   const [hovered, setHovered] = useState(false)
+
+  const categoryLabel: Record<ProjectCategory, string> = {
+    development: t('category_development'),
+    'ux-ui': t('category_uxui'),
+    branding: t('category_branding'),
+  }
 
   const isBranding = project.category === 'branding'
   const baseScale = project.imageScale ?? 0.85
@@ -50,7 +57,9 @@ export default function ProjectCard({ project, href }: Props) {
       <div className="p-5 flex flex-col flex-1">
         <div className="flex items-center justify-between mb-2">
           <span className="text-xs text-accent font-medium uppercase tracking-wider">
-            {project.category === 'development' ? t('category_development') : t('category_branding')}
+            {projectCategories(project)
+              .map((category) => categoryLabel[category])
+              .join(' · ')}
           </span>
           {project.tags && (
             <div className="flex flex-wrap justify-end gap-1">

@@ -10,6 +10,7 @@ export default function ProjectsPage() {
       headingAccent={t('heading_accent')}
       subheading={t('subheading')}
       filterAll={t('filter_all')}
+      filterUxui={t('filter_uxui')}
       filterDev={t('filter_dev')}
       filterDesign={t('filter_design')}
       filterReact={t('filter_react')}

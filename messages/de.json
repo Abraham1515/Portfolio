@@ -12,7 +12,12 @@
     "cta_contact": "Kontakt aufnehmen"
   },
   "typewriter": {
-    "strings": ["Web-Entwickler", "UX/UI-Designer", "Markendesigner", "Digitale Strategie"]
+    "strings": [
+      "Web-Entwickler",
+      "UX/UI-Designer",
+      "Markendesigner",
+      "Digitale Strategie"
+    ]
   },
   "home": {
     "selected_work": "Ausgewählte Arbeiten",
@@ -27,6 +32,7 @@
     "heading_accent": "Arbeiten",
     "subheading": "Entwicklungs-, UX/UI- und Branding-Projekte aus verschiedenen Branchen.",
     "filter_all": "Alle",
+    "filter_uxui": "UX/UI",
     "practice_tag": "React-Übung",
     "filter_dev": "Entwicklung",
     "filter_design": "Design & Branding",
@@ -35,6 +41,7 @@
     "filter_flutter": "Flutter",
     "filter_android": "Android",
     "category_development": "Entwicklung",
+    "category_uxui": "UX/UI",
     "category_branding": "Design & Branding"
   },
   "about": {
@@ -59,6 +66,10 @@
     "print": "Drucken"
   },
   "project_detail": {
+    "prototype": "Interaktiver Prototyp",
+    "prototype_hint": "Klick dich durch die Demo wie durch die echte App.",
+    "prototype_fullscreen": "Vollbild",
+    "prototype_open": "In Figma öffnen",
     "back": "Zurück zu Projekten",
     "view_github": "Auf GitHub ansehen",
     "github_private": "Privates GitHub",
@@ -69,7 +80,13 @@
     "live_demo": "Website besuchen",
     "gallery": "Galerie",
     "screenshots_heading": "So sieht die App aus",
-    "tap_to_enlarge": "Zum Vergrößern anklicken"
+    "tap_to_enlarge": "Zum Vergrößern anklicken",
+    "typography": "Typografie",
+    "type_display": "Headlines",
+    "type_body": "Fließtext",
+    "screens": "Screens",
+    "palette_brand": "Markenpalette",
+    "palette_sections": "Sekundärfarben"
   },
   "project_content": {
     "empty-inbox": "Empty Inbox ist ein Büro-Simulator, entwickelt mit Godot und veröffentlicht unter meinem eigenen Label, Torrevieja Videogame Studio.\n\nDu betreust den Posteingang von Evership: rostende Grills, Drohnen, die nicht tauchen wollen, Sneaker in der falschen Größe. Die Warteschlange wird nie kürzer, und jede Nachricht wartet auf eine Antwort, die du selbst schreibst – Wort für Wort, in ein Textfeld.\n\nSo wäre die Arbeit unerträglich langweilig. Deshalb hat das Support-Team sein eigenes Spiel: Jeden Morgen steckt es die Köpfe zusammen und wählt ein Wort – TEMPEST, GLITCH, was gerade kommt – und es zu verwenden wird Pflicht. Keine optionale Herausforderung, kein Ratschlag. Ist es das Wort des Tages, kommt es in deine Antworten.\n\nDas Problem: Quality liest alles, was deine Tastatur verlässt – Einstieg, Diagnose, Lösung, Abschluss und Rechtschreibung, Punkt für Punkt. Das Wort unterzubringen reicht also nicht; es muss hinein, ohne dass die Antwort darunter leidet. Fällt es auf, zieht Quality dir Punkte ab.\n\nErscheint auf Steam für PC und Mac. In Entwicklung, Veröffentlichungstermin wird noch bekannt gegeben.",
@@ -85,7 +102,7 @@
     "spanish-food": "Branding-Projekt für ein Unternehmen, das spanische Gourmetprodukte in den USA vertreibt.",
     "panaghia": "Branding für eine Konditorei und ein Café in Alcantarilla, Murcia. Inspiriert vom Namensbedeutung: Handwerk, Eleganz und Premium-Qualität.",
     "manolhigos": "Branding für einen Feigenproduzenten aus Almoharín, Extremadura. Handwerkliche, zeitlose Bildsprache, die Herkunft und Qualität betont.",
-    "biocomercio": "Branding für eine Bio-Produktmarke. Klare, zugängliche Bildsprache, die Natürlichkeit, Vertrauen und Nachhaltigkeit vermittelt.",
+    "biocomercio": "Markenidentität und E-Commerce-Design für einen Bio-Nussproduzenten aus Alicante — vom Logo bis zum voll navigierbaren Prototyp des Shops.",
     "plateros": "Branding für Platero's, ein Spezialitätenkaffee im Zentrum von Madrid.",
     "madrid-prime": "Branding für eine Luxusimmobilienagentur in Madrid. Exklusivität, Professionalität und Vertrauen für den Premium-Markt.",
     "movik": "Branding für ein Unternehmen für adaptive Mobilitätslösungen. Inklusives, leistungsorientiertes Design für Menschen mit eingeschränkter Mobilität.",
@@ -109,5 +126,17 @@
     "iscalis": "Branding für eine Anwaltskanzlei. Klare, zeitgemäße Identität, die Professionalität und Vertrauen vermittelt.",
     "la-vieja-calle": "Branding für ein Restaurant. Klassische, hochwertige Identität inspiriert von traditioneller Küche und gehobener Gastronomie.",
     "lunn": "Branding für ein Dentallabor. Moderne, professionelle Identität mit Fokus auf Präzision und Vertrauen."
+  },
+  "project_sections": {
+    "biocomercio": {
+      "branding": {
+        "title": "Eine Marke, die nach Feld schmeckt",
+        "body": "Das visuelle System kommt direkt vom Produkt: die Gelb- und Cremetöne der Mandelhaine, ein Blattgrün für das Ökologische und ein Terrakotta für Wärme — ohne das übliche „Bio“-Grün. Corben mit seinen runden Serifen gibt den Headlines die Markenstimme; Manrope trägt die langen Texte, ohne zu stören."
+      },
+      "uxui": {
+        "title": "Von der Identität zum begehbaren Shop",
+        "body": "Auf dieser Basis der komplette E-Commerce in Figma: Startseite, Übersicht, Produktseite, Rezepte und die Unternehmensseiten. Die Navigation ist eine Komponente mit eigenen Zuständen — die Menüs öffnen sich wirklich und jeder Link führt zu seinem Screen. Der Prototyp unten ist die echte Datei, kein Video."
+      }
+    }
   }
 }

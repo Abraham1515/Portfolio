@@ -7,7 +7,12 @@ import { projects } from '@/lib/projects'
 
 export default function HomePage({ params: { locale } }: { params: { locale: string } }) {
   const t = useTranslations()
-  const featured = projects.filter((p) => p.category === 'development').slice(0, 3)
+  // Explicitly featured work leads; development fills whatever room is left.
+  const visible = projects.filter((p) => !p.hidden)
+  const featured = [
+    ...visible.filter((p) => p.featured),
+    ...visible.filter((p) => !p.featured && p.category === 'development'),
+  ].slice(0, 3)
 
   function projectHref(id: string) {
     return locale === 'en' ? `/projects/${id}` : `/${locale}/projects/${id}`

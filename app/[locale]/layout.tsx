@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Inter, Space_Grotesk } from 'next/font/google'
+import { Inter, Space_Grotesk, Corben, Manrope } from 'next/font/google'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages } from 'next-intl/server'
 import { notFound } from 'next/navigation'
@@ -10,6 +10,10 @@ import Footer from '@/components/Footer'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space-grotesk' })
+// Biocomercio's own typefaces, loaded so its type specimen shows the real thing
+// rather than a screenshot of it.
+const corben = Corben({ subsets: ['latin'], weight: ['400', '700'], variable: '--font-corben' })
+const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope' })
 
 export const metadata: Metadata = {
   title: 'Abraham Pérez — Web Developer & UX/UI Designer',
@@ -32,7 +36,7 @@ export default async function LocaleLayout({
   const messages = await getMessages()
 
   return (
-    <html lang={locale} className={`${inter.variable} ${spaceGrotesk.variable}`}>
+    <html lang={locale} className={`${inter.variable} ${spaceGrotesk.variable} ${corben.variable} ${manrope.variable}`}>
       <head>
         <script
           dangerouslySetInnerHTML={{

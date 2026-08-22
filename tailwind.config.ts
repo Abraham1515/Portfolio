@@ -20,6 +20,8 @@ const config: Config = {
       fontFamily: {
         sans: ['var(--font-inter)'],
         display: ['var(--font-space-grotesk)'],
+        'brand-display': ['var(--font-corben)', 'Georgia', 'serif'],
+        'brand-sans': ['var(--font-manrope)', 'system-ui', 'sans-serif'],
       },
     },
   },

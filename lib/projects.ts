@@ -1,4 +1,30 @@
-export type ProjectCategory = 'development' | 'branding'
+export type ProjectCategory = 'development' | 'ux-ui' | 'branding'
+
+export interface FigmaPrototype {
+  /** Prototype URL from Figma's Share dialog (needs public view access) */
+  url: string
+  /** Aspect ratio of the frames, e.g. '390/844' for a phone */
+  aspect: string
+}
+
+/**
+ * A chapter of a case study. Projects that span more than one discipline tell
+ * the story in order — the identity first, then what was built on top of it —
+ * instead of flattening everything into a single description.
+ */
+export interface ProjectSection {
+  /** Sets the eyebrow label and the accent treatment */
+  kind: ProjectCategory
+  /** Looks up project_sections.<projectId>.<key>.{title,body} in the messages */
+  key: string
+  logo?: string
+  /** Swatch groups, as hex. No colour names, so there is nothing to translate */
+  palettes?: { key: 'brand' | 'sections'; colors: string[] }[]
+  typography?: { family: string; role: 'display' | 'body'; sample: string }[]
+  figma?: FigmaPrototype
+  /** Mixed aspect ratios are fine — they lay out in a masonry grid */
+  images?: string[]
+}
 
 export interface AppDownloadLink {
   label: string
@@ -11,7 +37,13 @@ export interface Project {
   title: string
   description: string
   fullDescription?: string
+  /** Primary discipline: drives the card treatment and the first chip */
   category: ProjectCategory
+  /** Extra disciplines, so a project can be found under more than one filter */
+  categories?: ProjectCategory[]
+  /** Pinned to the Selected Work row on the homepage */
+  featured?: boolean
+  sections?: ProjectSection[]
   image: string
   heroImage?: string
   logo?: string
@@ -25,6 +57,9 @@ export interface Project {
   privateGithub?: boolean
   demoLink?: string
   downloads?: AppDownloadLink[]
+  figma?: FigmaPrototype
+  /** Domain shown in the fake address bar above an embedded prototype */
+  siteUrl?: string
   tags?: string[]
   year?: number
   client?: string
@@ -268,12 +303,56 @@ export const projects: Project[] = [
   },
   {
     id: 'biocomercio',
-    hidden: true,
     title: 'Biocomercio',
     description:
-      'Branding for an organic products brand. Clean, friendly visual language conveying naturalness, trust, and sustainability.',
+      'Brand identity and e-commerce design for an organic food producer in Alicante, from the logo to a fully prototyped storefront.',
     category: 'branding',
+    categories: ['ux-ui'],
+    featured: true,
     image: '/assets/Design/bio.jpg',
+    logo: '/assets/Projects/biocomercio/logo-square.png',
+    siteUrl: 'biocomercio.es',
+    tags: ['Figma', 'Branding', 'UX/UI'],
+    sections: [
+      {
+        kind: 'branding',
+        key: 'branding',
+        logo: '/assets/Projects/biocomercio/logo-square.png',
+        palettes: [
+          // Sampled pixel by pixel from the logo itself
+          { key: 'brand', colors: ['#FFCD01', '#7DC202', '#009029', '#000000', '#FFFFFF'] },
+          // The wider range the site sections draw on, sampled from the Figma file
+          // and ordered by how much of the design each colour actually covers.
+          {
+            key: 'sections',
+            colors: ['#FFDF80', '#FFF7E2', '#DA7635', '#D04437', '#89AB5D', '#B7CC9C', '#F2D0C4', '#292929'],
+          },
+        ],
+        typography: [
+          { family: 'Corben', role: 'display', sample: 'Sabor en tu estilo de vida' },
+          {
+            family: 'Manrope',
+            role: 'body',
+            sample: 'Frutos secos ecológicos cultivados y envasados en Alicante.',
+          },
+        ],
+      },
+      {
+        kind: 'ux-ui',
+        key: 'uxui',
+        figma: {
+          url: 'https://www.figma.com/proto/3cBnp9JDMBmBZ9ZgFHB9Vw/Biocomercio?node-id=68-5225&starting-point-node-id=68%3A5225',
+          aspect: '1440/900',
+        },
+        images: [
+          '/assets/Projects/biocomercio/menu-states.jpg',
+          '/assets/Projects/biocomercio/listado.jpg',
+          '/assets/Projects/biocomercio/detalle.jpg',
+          '/assets/Projects/biocomercio/recetas.jpg',
+          '/assets/Projects/biocomercio/footer.jpg',
+        ],
+      },
+    ],
   },
   {
     id: 'plateros',
@@ -461,3 +540,26 @@ export const projects: Project[] = [
     image: '/assets/Design/lun.jpeg',
   },
 ]
+
+/** Every discipline a project belongs to, primary first */
+export function projectCategories(project: Project): ProjectCategory[] {
+  return [project.category, ...(project.categories ?? [])]
+}
+
+export function hasCategory(project: Project, category: ProjectCategory): boolean {
+  return projectCategories(project).includes(category)
+}
+
+/**
+ * Whether the detail page has more to show than the card already does. Branding
+ * entries that are just a logo stay unlinked, so no one clicks into a dead end.
+ */
+export function hasDetailPage(project: Project): boolean {
+  return Boolean(
+    project.category === 'development' ||
+      project.sections?.length ||
+      project.gallery?.length ||
+      project.screenshots?.length ||
+      project.figma
+  )
+}

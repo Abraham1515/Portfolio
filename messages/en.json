@@ -12,7 +12,12 @@
     "cta_contact": "Get in touch"
   },
   "typewriter": {
-    "strings": ["Web Developer", "UX/UI Designer", "Brand Designer", "Digital Strategist"]
+    "strings": [
+      "Web Developer",
+      "UX/UI Designer",
+      "Brand Designer",
+      "Digital Strategist"
+    ]
   },
   "home": {
     "selected_work": "Selected Work",
@@ -27,6 +32,7 @@
     "heading_accent": "Work",
     "subheading": "Development, UX/UI, and branding projects across various industries.",
     "filter_all": "All",
+    "filter_uxui": "UX/UI",
     "practice_tag": "React practice",
     "filter_dev": "Development",
     "filter_design": "Design & Branding",
@@ -35,6 +41,7 @@
     "filter_flutter": "Flutter",
     "filter_android": "Android",
     "category_development": "Development",
+    "category_uxui": "UX/UI",
     "category_branding": "Design & Branding"
   },
   "about": {
@@ -59,6 +66,10 @@
     "print": "Print"
   },
   "project_detail": {
+    "prototype": "Interactive prototype",
+    "prototype_hint": "Click through the demo just like the real app.",
+    "prototype_fullscreen": "Fullscreen",
+    "prototype_open": "Open in Figma",
     "back": "Back to projects",
     "view_github": "View on GitHub",
     "github_private": "Private GitHub",
@@ -69,7 +80,13 @@
     "live_demo": "Visit Website",
     "gallery": "Gallery",
     "screenshots_heading": "Inside the app",
-    "tap_to_enlarge": "Click to enlarge"
+    "tap_to_enlarge": "Click to enlarge",
+    "typography": "Typography",
+    "type_display": "Headlines",
+    "type_body": "Body",
+    "screens": "Screens",
+    "palette_brand": "Brand palette",
+    "palette_sections": "Section secondaries"
   },
   "project_content": {
     "empty-inbox": "Empty Inbox is an office simulator built in Godot and released under my own label, Torrevieja Videogame Studio.\n\nYou work the Evership inbox: barbecues going rusty, drones that refuse to dive, sneakers in the wrong size. The queue never shortens, and every message waits for a reply you write yourself, word by word, in a text box.\n\nLeft at that, the job would be unbearably dull. So the support team has a game of its own: every morning they conspire and pick a word — TEMPEST, GLITCH, whatever comes up — and using it becomes mandatory. Not an optional challenge, not a suggestion. If it's the word of the day, it goes in your replies.\n\nThe trouble is that Quality reads everything that leaves your keyboard: opening, diagnosis, solution, closing and spelling, point by point. So slipping the word in isn't enough — it has to go in without the reply suffering for it. If it sticks out, Quality charges you for it.\n\nComing to Steam for PC and Mac. In development, release date to be announced.",
@@ -85,7 +102,7 @@
     "spanish-food": "Branding for a company selling Spanish Gourmet products in the United States.",
     "panaghia": "Branding for a confectionery and café in Alcantarilla, Murcia. Inspired by the name's meaning — craftsmanship, elegance, and premium quality.",
     "manolhigos": "Branding for a fig producer from Almoharín, Extremadura. Timeless, handcrafted visual language emphasizing origin and craftsmanship.",
-    "biocomercio": "Branding for an organic products brand. Clean, friendly visual language conveying naturalness, trust, and sustainability.",
+    "biocomercio": "Brand identity and e-commerce design for an organic nut producer in Alicante — from the logo to a fully navigable prototype of the storefront.",
     "plateros": "Branding for a specialty coffee shop in the center of Madrid.",
     "madrid-prime": "Branding for a high-end real estate agency in Madrid. Exclusivity, professionalism, and trust aligned with a premium market.",
     "movik": "Branding for an adaptive mobility solutions company. Inclusive, performance-driven design for people with reduced mobility.",
@@ -109,5 +126,17 @@
     "iscalis": "Branding for a law firm. Clean, elegant, and contemporary identity conveying professionalism and trust.",
     "la-vieja-calle": "Restaurant branding conveying a classic, premium identity inspired by traditional cuisine and refined dining.",
     "lunn": "Branding for a dental laboratory. Clean, modern, and professional — emphasizing precision and trust."
+  },
+  "project_sections": {
+    "biocomercio": {
+      "branding": {
+        "title": "A brand that tastes of the field",
+        "body": "The visual system comes straight from the product: the yellows and creams of the almond groves, a leaf green for the organic side, and a terracotta that adds warmth without falling back on the usual 'bio' green. Corben, with its rounded serifs, carries the brand voice in the headlines; Manrope holds the long copy without adding noise."
+      },
+      "uxui": {
+        "title": "From identity to a storefront you can walk through",
+        "body": "On that foundation, the full e-commerce designed in Figma: home, listing, product page, recipes and the corporate pages. Navigation is a component with its own states, so the dropdowns actually open and every link goes to its real screen. The prototype below is the live file, not a video."
+      }
+    }
   }
 }
