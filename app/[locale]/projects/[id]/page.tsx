@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -18,6 +19,23 @@ export function generateStaticParams() {
   return locales.flatMap((locale) =>
     projects.map((project) => ({ locale, id: project.id }))
   )
+}
+
+/**
+ * Hidden projects keep a working, shareable URL but stay out of search engines.
+ * That is what makes "unlisted" different from "deleted".
+ */
+export async function generateMetadata({
+  params: { id },
+}: {
+  params: { locale: string; id: string }
+}): Promise<Metadata> {
+  const project = projects.find((p) => p.id === id)
+  if (!project) return {}
+  return {
+    title: `${project.title} — Abraham Pérez`,
+    robots: project.hidden ? { index: false, follow: false } : undefined,
+  }
 }
 
 export default async function ProjectDetailPage({
@@ -48,7 +66,9 @@ export default async function ProjectDetailPage({
   const sectionsWithCopy = sections.map((section) => ({
     ...section,
     copy: {
-      eyebrow: categoryLabel[section.kind],
+      eyebrow: section.narrativeEyebrow
+        ? tSections(`${project.id}.${section.key}.eyebrow`)
+        : categoryLabel[section.kind],
       title: tSections(`${project.id}.${section.key}.title`),
       body: tSections(`${project.id}.${section.key}.body`),
     },

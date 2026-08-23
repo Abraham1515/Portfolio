@@ -14,6 +14,8 @@ interface Props {
   openLabel: string
   /** Drop the heading and the frame: the caller supplies its own chrome */
   bare?: boolean
+  /** Hide Figma's own frame arrows when the design navigates itself */
+  hideControls?: boolean
 }
 
 /**
@@ -21,7 +23,7 @@ interface Props {
  * file key and node in the path/query, so the conversion is just a host swap
  * plus the params that hide Figma's own chrome.
  */
-export function toEmbedUrl(url: string): string {
+export function toEmbedUrl(url: string, hideControls = false): string {
   try {
     const parsed = new URL(url)
     parsed.hostname = 'embed.figma.com'
@@ -32,6 +34,11 @@ export function toEmbedUrl(url: string): string {
     parsed.searchParams.set('content-scaling', 'fixed')
     parsed.searchParams.set('footer', 'false')
     parsed.searchParams.set('device-frame', 'false')
+    if (hideControls) {
+      // Also removes the prev/next frame arrows, which is the point
+      parsed.searchParams.set('viewport-controls', 'false')
+      parsed.searchParams.set('hide-ui', '1')
+    }
     return parsed.toString()
   } catch {
     return url
@@ -46,6 +53,7 @@ export default function FigmaPrototype({
   fullscreenLabel,
   openLabel,
   bare = false,
+  hideControls = false,
 }: Props) {
   const frame = useRef<HTMLDivElement>(null)
   const [failed, setFailed] = useState(false)
@@ -71,7 +79,7 @@ export default function FigmaPrototype({
         style={{ aspectRatio: aspect }}
       >
         <iframe
-          src={toEmbedUrl(url)}
+          src={toEmbedUrl(url, hideControls)}
           title={heading}
           className="w-full h-full"
           allowFullScreen

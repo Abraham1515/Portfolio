@@ -125,7 +125,8 @@
     "ingelanz": "Branding für ein Green-Engineering-Unternehmen auf Lanzarote. Nachhaltigkeit, technische Expertise und Umweltverantwortung.",
     "iscalis": "Branding für eine Anwaltskanzlei. Klare, zeitgemäße Identität, die Professionalität und Vertrauen vermittelt.",
     "la-vieja-calle": "Branding für ein Restaurant. Klassische, hochwertige Identität inspiriert von traditioneller Küche und gehobener Gastronomie.",
-    "lunn": "Branding für ein Dentallabor. Moderne, professionelle Identität mit Fokus auf Präzision und Vertrauen."
+    "lunn": "Branding für ein Dentallabor. Moderne, professionelle Identität mit Fokus auf Präzision und Vertrauen.",
+    "dropson-platform": "Interne Marketing-Plattform, end-to-end konzipiert und gebaut: Lead-Erfassung, Kontaktdatenbank, CRM-Pipeline, Landingpage-Builder, E-Mail-Vorlagen und Kampagnen-Analytics. In Produktion und täglich im Einsatz."
   },
   "project_sections": {
     "biocomercio": {
@@ -136,6 +137,28 @@
       "uxui": {
         "title": "Von der Identität zum begehbaren Shop",
         "body": "Auf dieser Basis der komplette E-Commerce in Figma: Startseite, Übersicht, Produktseite, Rezepte und die Unternehmensseiten. Die Navigation ist eine Komponente mit eigenen Zuständen — die Menüs öffnen sich wirklich und jeder Link führt zu seinem Screen. Der Prototyp unten ist die echte Datei, kein Video."
+      }
+    },
+    "dropson-platform": {
+      "problem": {
+        "eyebrow": "Die Herausforderung",
+        "title": "Eine Landingpage alle zwei Wochen",
+        "body": "Dropsons Landingpages liefen auf WordPress. Auf dem Papier funktionierte das; in der Praxis ging jede Kampagne durch die Entwicklung: Seite bauen, Formular anschließen, Kontakte von Hand exportieren, Ergebnisse in einer Tabelle abgleichen.\n\nDas tatsächliche Tempo lag bei einer Landingpage alle zwei Wochen. Marketing konnte keine Idee testen, ohne die Woche eines Kollegen zu belegen — also schlugen sie keine mehr vor. Das Werkzeug war nicht kaputt: Es war langsam, und diese Langsamkeit fraß die Ideen, bevor sie je erschienen."
+      },
+      "decision": {
+        "eyebrow": "Die Entscheidung",
+        "title": "Das Fahrrad gegen das Auto tauschen",
+        "body": "Ich schlug vor, WordPress zu verlassen und alles in React mit Supabase dahinter neu zu bauen. Keine technische Vorliebe: Unter WordPress bedeutete jede Verbesserung ein weiteres Plugin und eine weitere Abhängigkeit, und die Decke war bereits sichtbar. Mit eigener Basis konnte ich den gesamten Weg gestalten — von der Landingpage zum Lead, vom Lead zur Kampagne, von der Kampagne zur Zahl — statt fremde Teile zusammenzunähen.\n\nIch vertrat das im Wissen, beide Hälften zu übernehmen: Gestaltung und Umsetzung. Das ist der Vorteil, aus beiden Disziplinen zu kommen: nichts musste jemandem übersetzt, nichts über Machbarkeit verhandelt werden. Zwei Monate später war es in Produktion."
+      },
+      "tension": {
+        "eyebrow": "Der Zielkonflikt",
+        "title": "Schnell, ohne Fehler machen zu dürfen",
+        "body": "Dropson behandelt Industriewasser. Ein enges Feld, in dem präzise gesprochen werden muss: eine falsch kalibrierte Aussage über eine Behandlung ist kein Marketing-Tippfehler, sondern ein Problem mit EU-Regulierung. Schneller zu veröffentlichen war der leichte Teil; schneller zu veröffentlichen ohne Genauigkeit zu verlieren, nicht.\n\nDeshalb schreibt die Plattform keine Texte von Grund auf. Sie baut auf bereits freigegebenen Vorlagen auf, und der KI-Assistent dupliziert und übersetzt diese geprüften Inhalte in die Sprache des jeweiligen Marktes, statt sie zu erfinden. Das Tempo entsteht daraus, Arbeit nicht zu wiederholen — nicht daraus, den Anspruch zu senken."
+      },
+      "platform": {
+        "eyebrow": "Das Ergebnis",
+        "title": "Von einer alle zwei Wochen zu drei oder vier pro Woche",
+        "body": "Landings Center bringt den ganzen Zyklus an einen Ort: Landing bauen, Lead erfassen, in eine CRM-Pipeline einsortieren, wiederverwendbare Zielgruppen pflegen, E-Mail-Vorlage bauen, Kampagne senden und das Ergebnis messen. Vierzehn Bereiche, die Marketing täglich nutzt, ohne über mich zu gehen.\n\nDas Team ging von einer Landingpage alle zwei Wochen auf drei bis vier pro Woche — etwa siebenmal so viele, bei gleicher Besetzung. Die Einführung verlief organisch: Ich schlug es vor, die Leitung stimmte zu, und Marketing erkannte den Vorteil von selbst. Der Funktionsumfang wächst weiter.\n\nDie Demo unten ist das echte Produkt und lässt sich durchklicken. Die Daten sind aus Datenschutzgründen unkenntlich gemacht."
       }
     }
   }

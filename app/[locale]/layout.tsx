@@ -4,6 +4,7 @@ import { NextIntlClientProvider } from 'next-intl'
 import { getMessages } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { locales } from '@/i18n'
+import { unlistedIds } from '@/lib/projects'
 import '../globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -35,6 +36,14 @@ export default async function LocaleLayout({
   if (!locales.includes(locale as any)) notFound()
   const messages = await getMessages()
 
+  // next-intl ships the whole message tree to the browser on every page. Section
+  // copy is resolved on the server and passed down as props, so it never needs to
+  // travel — and unlisted work must not appear in anyone's view-source.
+  const { project_sections: _sections, ...rest } = messages as Record<string, unknown>
+  const projectContent = { ...((rest.project_content as Record<string, string>) ?? {}) }
+  for (const id of unlistedIds) delete projectContent[id]
+  const clientMessages = { ...rest, project_content: projectContent }
+
   return (
     <html lang={locale} className={`${inter.variable} ${spaceGrotesk.variable} ${corben.variable} ${manrope.variable}`}>
       <head>
@@ -53,7 +62,7 @@ export default async function LocaleLayout({
             style={{ display: 'none', visibility: 'hidden' }}
           />
         </noscript>
-        <NextIntlClientProvider messages={messages}>
+        <NextIntlClientProvider messages={clientMessages}>
           <Navbar />
           <main>{children}</main>
           <Footer />

@@ -125,7 +125,8 @@
     "ingelanz": "Branding para una empresa de ingeniería verde en Lanzarote. Sostenibilidad, experiencia técnica y responsabilidad medioambiental.",
     "iscalis": "Branding para un despacho de abogados. Identidad limpia y contemporánea que transmite profesionalidad y confianza.",
     "la-vieja-calle": "Branding para un restaurante. Identidad clásica y premium inspirada en la cocina tradicional y la gastronomía refinada.",
-    "lunn": "Branding para un laboratorio dental. Identidad moderna y profesional que enfatiza la precisión y la confianza."
+    "lunn": "Branding para un laboratorio dental. Identidad moderna y profesional que enfatiza la precisión y la confianza.",
+    "dropson-platform": "Plataforma interna de marketing diseñada y construida de principio a fin: captura de leads, base de contactos, pipeline CRM, creador de landings, plantillas de email y analítica de campañas. En producción y en uso diario."
   },
   "project_sections": {
     "biocomercio": {
@@ -136,6 +137,28 @@
       "uxui": {
         "title": "De la identidad a una tienda que se puede recorrer",
         "body": "Sobre esa base, el e-commerce completo diseñado en Figma: home, listado, ficha de producto, recetas y páginas corporativas. La navegación es un componente con estados propios, así que los desplegables se abren y cada enlace lleva a su pantalla de verdad. El prototipo de abajo es el archivo real, no un vídeo."
+      }
+    },
+    "dropson-platform": {
+      "problem": {
+        "eyebrow": "El reto",
+        "title": "Una landing cada dos semanas",
+        "body": "Las landings de Dropson se montaban en WordPress. Sobre el papel funcionaba; en la práctica, cada campaña pasaba por desarrollo: montar la página, conectar el formulario, exportar los contactos a mano y cruzar los resultados en una hoja de cálculo.\n\nEl ritmo real era de una landing cada dos semanas. Marketing no podía probar una idea sin ocupar la semana de otra persona, así que dejaron de proponerlas. La herramienta no estaba rota: era lenta, y esa lentitud se comía las ideas antes de que llegaran a salir."
+      },
+      "decision": {
+        "eyebrow": "La decisión",
+        "title": "Cambiar la bici por el coche",
+        "body": "Propuse salir de WordPress y reconstruirlo en React con Supabase detrás. No era una preferencia técnica: en WordPress cada mejora significaba un plugin más y una dependencia más, y el techo ya se veía. Con una base propia podía diseñar el recorrido entero —de la landing al lead, del lead a la campaña, de la campaña al dato— en lugar de coser piezas ajenas.\n\nLo defendí sabiendo que asumía las dos mitades, el diseño y la construcción. Ahí está la ventaja de venir de las dos disciplinas: no hubo que traducirle a nadie lo que quería, ni negociar qué era viable. Dos meses después estaba en producción."
+      },
+      "tension": {
+        "eyebrow": "La tensión",
+        "title": "Rápido, pero sin poder equivocarse",
+        "body": "Dropson trata agua industrial. Es un nicho estrecho donde se habla con propiedad: una afirmación mal calibrada sobre un tratamiento no es una errata de marketing, es un problema con la normativa europea. Acelerar la publicación era fácil; acelerarla sin perder rigor, no.\n\nPor eso la plataforma no genera textos de cero. Se apoya en plantillas ya validadas, y el asistente de IA duplica y traduce ese contenido aprobado a los idiomas de cada mercado en lugar de inventarlo. La velocidad sale de no repetir trabajo, no de bajar el listón."
+      },
+      "platform": {
+        "eyebrow": "El resultado",
+        "title": "De una cada dos semanas a tres o cuatro por semana",
+        "body": "Landings Center reúne el ciclo completo en un sitio: crear la landing, capturar el lead, clasificarlo en un pipeline CRM, guardar audiencias reutilizables, montar la plantilla de email, lanzar la campaña y medir el resultado. Catorce secciones que marketing usa a diario sin pasar por mí.\n\nEl equipo pasó de publicar una landing cada dos semanas a tres o cuatro por semana: unas siete veces más, con la misma gente. La adopción fue orgánica —lo propuse, dirección lo aprobó y marketing le vio la ventaja sola—, y sigue creciendo en funcionalidades.\n\nLa demo de aquí abajo es el producto real y se navega. Los datos están difuminados por privacidad."
       }
     }
   }

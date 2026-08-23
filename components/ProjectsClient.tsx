@@ -24,13 +24,15 @@ interface Props {
 }
 
 const visible = projects.filter((p) => !p.hidden)
+/** Archived work is still reachable by tag; unlisted work never is */
+const searchable = projects.filter((p) => !p.unlisted)
 
 /** Tags that already have their own button in the main filter row */
 const primaryTags = ['React', 'React Native', 'Flutter', 'Android']
 
 /** Every other tag in use, so no technology is left without a filter */
 const secondaryTags = Array.from(
-  new Set(projects.flatMap((p) => p.tags ?? []))
+  new Set(searchable.flatMap((p) => p.tags ?? []))
 )
   .filter((tag) => !primaryTags.includes(tag))
   .sort((a, b) => a.localeCompare(b))
@@ -73,9 +75,9 @@ export default function ProjectsClient({
     active === 'all'
       ? visible
       : active === 'practice'
-        ? projects.filter((p) => p.practice)
+        ? searchable.filter((p) => p.practice)
         : active.startsWith('tag:')
-          ? projects.filter((p) => p.tags?.includes(active.slice(4)))
+          ? searchable.filter((p) => p.tags?.includes(active.slice(4)))
           : visible.filter((p) => hasCategory(p, active as ProjectCategory))
 
   return (

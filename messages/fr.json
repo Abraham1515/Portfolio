@@ -125,7 +125,8 @@
     "ingelanz": "Branding pour une entreprise d'ingénierie verte à Lanzarote. Durabilité, expertise technique et responsabilité environnementale.",
     "iscalis": "Branding pour un cabinet d'avocats. Identité épurée et contemporaine transmettant professionnalisme et confiance.",
     "la-vieja-calle": "Branding pour un restaurant. Identité classique et premium inspirée de la cuisine traditionnelle et de la gastronomie raffinée.",
-    "lunn": "Branding pour un laboratoire dentaire. Identité moderne et professionnelle mettant en avant la précision et la confiance."
+    "lunn": "Branding pour un laboratoire dentaire. Identité moderne et professionnelle mettant en avant la précision et la confiance.",
+    "dropson-platform": "Plateforme marketing interne conçue et développée de bout en bout : capture de leads, base de contacts, pipeline CRM, créateur de landing pages, modèles d’emails et analytique de campagnes. En production et utilisée quotidiennement."
   },
   "project_sections": {
     "biocomercio": {
@@ -136,6 +137,28 @@
       "uxui": {
         "title": "De l'identité à une boutique que l'on parcourt",
         "body": "Sur cette base, l'e-commerce complet conçu dans Figma : accueil, liste, fiche produit, recettes et pages institutionnelles. La navigation est un composant avec ses propres états : les menus s'ouvrent vraiment et chaque lien mène à son écran. Le prototype ci-dessous est le fichier réel, pas une vidéo."
+      }
+    },
+    "dropson-platform": {
+      "problem": {
+        "eyebrow": "Le défi",
+        "title": "Une landing toutes les deux semaines",
+        "body": "Les landing pages de Dropson tournaient sous WordPress. Sur le papier cela fonctionnait ; en pratique, chaque campagne passait par le développement : monter la page, brancher le formulaire, exporter les contacts à la main, recouper les résultats dans un tableur.\n\nLe rythme réel était d’une landing toutes les deux semaines. Le marketing ne pouvait pas tester une idée sans mobiliser la semaine de quelqu’un d’autre, alors ils ont cessé d’en proposer. L’outil n’était pas cassé : il était lent, et cette lenteur dévorait les idées avant qu’elles ne sortent."
+      },
+      "decision": {
+        "eyebrow": "La décision",
+        "title": "Troquer le vélo contre la voiture",
+        "body": "J’ai proposé de quitter WordPress et de tout reconstruire en React avec Supabase derrière. Ce n’était pas une préférence technique : sous WordPress, chaque amélioration signifiait un plugin de plus et une dépendance de plus, et le plafond était déjà visible. Avec notre propre base, je pouvais concevoir le parcours entier — de la landing au lead, du lead à la campagne, de la campagne à la donnée — au lieu d’assembler les pièces des autres.\n\nJe l’ai défendu en sachant que j’assumais les deux moitiés, la conception et la construction. C’est l’avantage de venir des deux disciplines : rien à traduire à personne, rien à négocier sur la faisabilité. Deux mois plus tard, c’était en production."
+      },
+      "tension": {
+        "eyebrow": "La tension",
+        "title": "Vite, sans droit à l’erreur",
+        "body": "Dropson traite l’eau industrielle. C’est un domaine étroit où il faut parler avec justesse : une affirmation mal calibrée sur un traitement n’est pas une coquille marketing, c’est un problème avec la réglementation européenne. Publier plus vite était la partie facile ; publier plus vite sans perdre en rigueur, non.\n\nLa plateforme n’écrit donc pas les textes de zéro. Elle s’appuie sur des modèles déjà validés, et l’assistant IA duplique et traduit ce contenu approuvé vers la langue de chaque marché au lieu de l’inventer. La vitesse vient de ne pas refaire le travail, pas d’abaisser le niveau d’exigence."
+      },
+      "platform": {
+        "eyebrow": "Le résultat",
+        "title": "D’une toutes les deux semaines à trois ou quatre par semaine",
+        "body": "Landings Center réunit tout le cycle au même endroit : créer la landing, capter le lead, le classer dans un pipeline CRM, conserver des audiences réutilisables, composer le modèle d’email, lancer la campagne et mesurer le résultat. Quatorze sections que le marketing utilise chaque jour sans passer par moi.\n\nL’équipe est passée d’une landing toutes les deux semaines à trois ou quatre par semaine : environ sept fois plus, à effectif constant. L’adoption a été organique — je l’ai proposé, la direction a validé, et le marketing y a vu l’intérêt tout seul — et le périmètre continue de s’élargir.\n\nLa démo ci-dessous est le produit réel, et elle se parcourt. Les données sont floutées pour préserver la confidentialité."
       }
     }
   }

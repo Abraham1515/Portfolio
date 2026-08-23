@@ -125,7 +125,8 @@
     "ingelanz": "Branding for a green engineering company in Lanzarote. Sustainability, technical expertise, and environmental responsibility.",
     "iscalis": "Branding for a law firm. Clean, elegant, and contemporary identity conveying professionalism and trust.",
     "la-vieja-calle": "Restaurant branding conveying a classic, premium identity inspired by traditional cuisine and refined dining.",
-    "lunn": "Branding for a dental laboratory. Clean, modern, and professional — emphasizing precision and trust."
+    "lunn": "Branding for a dental laboratory. Clean, modern, and professional — emphasizing precision and trust.",
+    "dropson-platform": "Internal marketing platform designed and built end-to-end: lead capture, contact database, CRM pipeline, landing builder, email templates and campaign analytics. In production and in daily use."
   },
   "project_sections": {
     "biocomercio": {
@@ -136,6 +137,28 @@
       "uxui": {
         "title": "From identity to a storefront you can walk through",
         "body": "On that foundation, the full e-commerce designed in Figma: home, listing, product page, recipes and the corporate pages. Navigation is a component with its own states, so the dropdowns actually open and every link goes to its real screen. The prototype below is the live file, not a video."
+      }
+    },
+    "dropson-platform": {
+      "problem": {
+        "eyebrow": "The problem",
+        "title": "One landing page every two weeks",
+        "body": "Dropson’s landing pages ran on WordPress. On paper it worked; in practice every campaign went through development: build the page, wire up the form, export the contacts by hand, reconcile the results in a spreadsheet.\n\nThe real pace was one landing page every two weeks. Marketing could not test an idea without taking up someone else’s week, so they stopped proposing them. The tool was not broken. It was slow, and that slowness ate the ideas before they ever shipped."
+      },
+      "decision": {
+        "eyebrow": "The call",
+        "title": "Trading the bike for the car",
+        "body": "I proposed leaving WordPress and rebuilding on React with Supabase behind it. Not a technical preference: on WordPress every improvement meant another plugin and another dependency, and the ceiling was already in sight. With our own foundation I could design the whole journey — landing to lead, lead to campaign, campaign to data — instead of stitching other people’s pieces together.\n\nI made the case knowing I was taking on both halves, the design and the build. That is the upside of coming from both disciplines: nothing had to be translated to anyone, and nothing had to be negotiated about what was feasible. Two months later it was in production."
+      },
+      "tension": {
+        "eyebrow": "The tension",
+        "title": "Fast, with no room to be wrong",
+        "body": "Dropson treats industrial water. It is a narrow field where language has to be exact: a badly calibrated claim about a treatment is not a marketing typo, it is a problem with EU regulation. Publishing faster was the easy part; publishing faster without losing rigour was not.\n\nSo the platform does not write copy from scratch. It builds on already-approved templates, and the AI assistant duplicates and translates that vetted content into each market’s language rather than inventing it. The speed comes from not repeating work, not from lowering the bar."
+      },
+      "platform": {
+        "eyebrow": "The outcome",
+        "title": "From one every two weeks to three or four a week",
+        "body": "Landings Center brings the whole cycle into one place: build the landing, capture the lead, sort it into a CRM pipeline, keep reusable audiences, compose the email template, send the campaign and measure the result. Fourteen sections marketing uses daily without going through me.\n\nThe team went from publishing one landing page every two weeks to three or four a week — roughly seven times more, with the same headcount. Adoption was organic: I proposed it, management approved it, and marketing saw the upside on its own. It keeps growing in scope.\n\nThe demo below is the real product, and it is navigable. Data is blurred for privacy."
       }
     }
   }

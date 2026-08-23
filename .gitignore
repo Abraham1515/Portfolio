@@ -30,3 +30,6 @@ npm-debug.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Raw internal screenshots: contain third-party personal data, never commit
+public/assets/Projects/dropson.eu/

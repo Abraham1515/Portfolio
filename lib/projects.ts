@@ -5,6 +5,12 @@ export interface FigmaPrototype {
   url: string
   /** Aspect ratio of the frames, e.g. '390/844' for a phone */
   aspect: string
+  /**
+   * Hides Figma's own prev/next frame arrows. Use when the screens carry their
+   * own navigation, so the arrows only jump around confusingly. Leave off for
+   * tall pages: the same control also enables scrolling inside the frame.
+   */
+  hideControls?: boolean
 }
 
 /**
@@ -17,6 +23,9 @@ export interface ProjectSection {
   kind: ProjectCategory
   /** Looks up project_sections.<projectId>.<key>.{title,body} in the messages */
   key: string
+  /** Reads an `eyebrow` from the same message node instead of the category label,
+   *  so a case study can run "The problem / The call / The platform" */
+  narrativeEyebrow?: boolean
   logo?: string
   /** Swatch groups, as hex. No colour names, so there is nothing to translate */
   palettes?: { key: 'brand' | 'sections'; colors: string[] }[]
@@ -50,6 +59,12 @@ export interface Project {
   gallery?: string[]
   screenshots?: string[]
   hidden?: boolean
+  /**
+   * Stronger than `hidden`: never surfaces anywhere in the UI, not even through
+   * a tag filter, and its copy is stripped from the client bundle. For work that
+   * has a shareable URL but must not be discoverable.
+   */
+  unlisted?: boolean
   /** Small exercise built to practise a technology, not a shipped product */
   practice?: boolean
   imageScale?: number
@@ -355,6 +370,45 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'dropson-platform',
+    // Kept out of the grid until he is actively job hunting; the detail page is
+    // unlisted and noindexed rather than deleted, so the link can be shared.
+    hidden: true,
+    unlisted: true,
+    title: 'Landings Center',
+    description:
+      'Internal marketing platform designed and built end-to-end: lead capture, contact database, CRM pipeline, landing builder, email templates and campaign analytics.',
+    category: 'ux-ui',
+    categories: ['development'],
+    image: '/assets/Projects/dropson-platform/landingcenter.png',
+    tags: ['Figma', 'React', 'UX/UI', 'Product'],
+    sections: [
+      { kind: 'ux-ui', key: 'problem', narrativeEyebrow: true },
+      { kind: 'ux-ui', key: 'decision', narrativeEyebrow: true },
+      { kind: 'ux-ui', key: 'tension', narrativeEyebrow: true },
+      {
+        kind: 'ux-ui',
+        key: 'platform',
+        narrativeEyebrow: true,
+        figma: {
+          url: 'https://www.figma.com/proto/5a7oyfh3OpepB0hsEOcWSu/Landings-Center--Demo-interactiva?node-id=1-2&starting-point-node-id=1%3A2',
+          aspect: '1918/908',
+          // The screens carry their own tour control, so Figma's history arrows
+          // would just be a confusing second set
+          hideControls: true,
+        },
+        images: [
+          '/assets/Projects/dropson-platform/Contacts.png',
+          '/assets/Projects/dropson-platform/CRMpipeline.png',
+          '/assets/Projects/dropson-platform/landingcreator.png',
+          '/assets/Projects/dropson-platform/analiticascampanas.png',
+          '/assets/Projects/dropson-platform/emailtemplates1.png',
+          '/assets/Projects/dropson-platform/noche.png',
+        ],
+      },
+    ],
+  },
+  {
     id: 'plateros',
     title: "Platero's",
     description: 'Branding for a specialty coffee shop in the center of Madrid.',
@@ -563,3 +617,6 @@ export function hasDetailPage(project: Project): boolean {
       project.figma
   )
 }
+
+/** Ids that must never reach the client bundle or any listing */
+export const unlistedIds = projects.filter((p) => p.unlisted).map((p) => p.id)

@@ -214,6 +214,7 @@ export default function ProjectSections({ sections, labels, siteUrl }: Props) {
                 fullscreenLabel={labels.prototypeFullscreen}
                 openLabel={labels.prototypeOpen}
                   bare
+                  hideControls={section.figma.hideControls}
                 />
               </div>
             </div>
