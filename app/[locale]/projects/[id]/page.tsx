@@ -112,7 +112,9 @@ export default async function ProjectDetailPage({
                   width={0}
                   height={0}
                   sizes="120px"
-                  className="h-[60px] w-auto rounded-[15px]"
+                  // White ground: transparent wordmarks would otherwise vanish
+                  // into the dark header, and opaque app icons cover it anyway.
+                  className="h-[60px] w-auto rounded-[15px] bg-white"
                   unoptimized
                 />
               </div>
