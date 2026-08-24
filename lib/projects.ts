@@ -381,6 +381,7 @@ export const projects: Project[] = [
     category: 'ux-ui',
     categories: ['development'],
     image: '/assets/Projects/dropson-platform/landingcenter.png',
+    logo: '/assets/Design/dropson.png',
     tags: ['Figma', 'React', 'UX/UI', 'Product'],
     sections: [
       { kind: 'ux-ui', key: 'problem', narrativeEyebrow: true },
