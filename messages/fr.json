@@ -86,7 +86,9 @@
     "type_body": "Texte",
     "screens": "Écrans",
     "palette_brand": "Palette de marque",
-    "palette_sections": "Secondaires de section"
+    "palette_sections": "Secondaires de section",
+    "pages_heading": "Pages du design",
+    "pages_hint": "Faites défiler dans la fenêtre pour parcourir chaque page entière."
   },
   "project_content": {
     "empty-inbox": "Empty Inbox est un simulateur de bureau développé sous Godot et publié sous mon propre label, Torrevieja Videogame Studio.\n\nVous tenez la boîte de réception d'Evership : des barbecues qui rouillent, des drones qui refusent de plonger, des baskets dans la mauvaise taille. La file ne descend jamais, et chaque message attend une réponse que vous rédigez vous-même, mot après mot, dans une zone de texte.\n\nAinsi, le travail serait d'un ennui insoutenable. C'est pourquoi l'équipe du support a son propre jeu : chaque matin, elle se concerte et choisit un mot — TEMPEST, GLITCH, celui qui sort — et l'employer devient obligatoire. Ni un défi facultatif, ni un conseil. Si c'est le mot du jour, il va dans vos réponses.\n\nLe problème, c'est que la Qualité lit tout ce qui sort de votre clavier : accroche, diagnostic, solution, conclusion et orthographe, point par point. Glisser le mot ne suffit donc pas : il faut le glisser sans que la réponse en pâtisse. S'il détonne, la Qualité vous le facture en points.\n\nÀ paraître sur Steam pour PC et Mac. En développement, date de sortie à annoncer.",
@@ -136,7 +138,7 @@
       },
       "uxui": {
         "title": "De l'identité à une boutique que l'on parcourt",
-        "body": "Sur cette base, l'e-commerce complet conçu dans Figma : accueil, liste, fiche produit, recettes et pages institutionnelles. La navigation est un composant avec ses propres états : les menus s'ouvrent vraiment et chaque lien mène à son écran. Le prototype ci-dessous est le fichier réel, pas une vidéo."
+        "body": "Sur cette base, l'e-commerce complet conçu dans Figma : accueil, liste, fiche produit, recettes et pages institutionnelles. La navigation est un composant avec ses propres états : les menus s'ouvrent vraiment et chaque lien mène à son écran. Ci-dessous, vous pouvez parcourir les pages complètes, telles qu’elles ont été conçues."
       }
     },
     "dropson-platform": {

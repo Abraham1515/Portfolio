@@ -31,6 +31,10 @@ export interface ProjectSection {
   palettes?: { key: 'brand' | 'sections'; colors: string[] }[]
   typography?: { family: string; role: 'display' | 'body'; sample: string }[]
   figma?: FigmaPrototype
+  /** Key in lib/demos.ts — a click-through demo served from our own screenshots */
+  demo?: string
+  /** Key in lib/demos.ts — full-page designs scrolled inside a browser window */
+  pageViewer?: string
   /** Mixed aspect ratios are fine — they lay out in a masonry grid */
   images?: string[]
 }
@@ -355,15 +359,9 @@ export const projects: Project[] = [
       {
         kind: 'ux-ui',
         key: 'uxui',
-        figma: {
-          url: 'https://www.figma.com/proto/3cBnp9JDMBmBZ9ZgFHB9Vw/Biocomercio?node-id=68-5225&starting-point-node-id=68%3A5225',
-          aspect: '1440/900',
-        },
+        pageViewer: 'biocomercio',
         images: [
           '/assets/Projects/biocomercio/menu-states.jpg',
-          '/assets/Projects/biocomercio/listado.jpg',
-          '/assets/Projects/biocomercio/detalle.jpg',
-          '/assets/Projects/biocomercio/recetas.jpg',
           '/assets/Projects/biocomercio/footer.jpg',
         ],
       },
@@ -391,21 +389,8 @@ export const projects: Project[] = [
         kind: 'ux-ui',
         key: 'platform',
         narrativeEyebrow: true,
-        figma: {
-          url: 'https://www.figma.com/proto/5a7oyfh3OpepB0hsEOcWSu/Landings-Center--Demo-interactiva?node-id=1-2&starting-point-node-id=1%3A2',
-          aspect: '1918/908',
-          // The screens carry their own tour control, so Figma's history arrows
-          // would just be a confusing second set
-          hideControls: true,
-        },
-        images: [
-          '/assets/Projects/dropson-platform/Contacts.png',
-          '/assets/Projects/dropson-platform/CRMpipeline.png',
-          '/assets/Projects/dropson-platform/landingcreator.png',
-          '/assets/Projects/dropson-platform/analiticascampanas.png',
-          '/assets/Projects/dropson-platform/emailtemplates1.png',
-          '/assets/Projects/dropson-platform/noche.png',
-        ],
+        // No gallery: the demo above already walks through all twenty screens
+        demo: 'landings-center',
       },
     ],
   },

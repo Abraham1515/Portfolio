@@ -86,7 +86,9 @@
     "type_body": "Fließtext",
     "screens": "Screens",
     "palette_brand": "Markenpalette",
-    "palette_sections": "Sekundärfarben"
+    "palette_sections": "Sekundärfarben",
+    "pages_heading": "Seiten des Designs",
+    "pages_hint": "Im Fenster scrollen, um jede Seite komplett zu durchlaufen."
   },
   "project_content": {
     "empty-inbox": "Empty Inbox ist ein Büro-Simulator, entwickelt mit Godot und veröffentlicht unter meinem eigenen Label, Torrevieja Videogame Studio.\n\nDu betreust den Posteingang von Evership: rostende Grills, Drohnen, die nicht tauchen wollen, Sneaker in der falschen Größe. Die Warteschlange wird nie kürzer, und jede Nachricht wartet auf eine Antwort, die du selbst schreibst – Wort für Wort, in ein Textfeld.\n\nSo wäre die Arbeit unerträglich langweilig. Deshalb hat das Support-Team sein eigenes Spiel: Jeden Morgen steckt es die Köpfe zusammen und wählt ein Wort – TEMPEST, GLITCH, was gerade kommt – und es zu verwenden wird Pflicht. Keine optionale Herausforderung, kein Ratschlag. Ist es das Wort des Tages, kommt es in deine Antworten.\n\nDas Problem: Quality liest alles, was deine Tastatur verlässt – Einstieg, Diagnose, Lösung, Abschluss und Rechtschreibung, Punkt für Punkt. Das Wort unterzubringen reicht also nicht; es muss hinein, ohne dass die Antwort darunter leidet. Fällt es auf, zieht Quality dir Punkte ab.\n\nErscheint auf Steam für PC und Mac. In Entwicklung, Veröffentlichungstermin wird noch bekannt gegeben.",
@@ -136,7 +138,7 @@
       },
       "uxui": {
         "title": "Von der Identität zum begehbaren Shop",
-        "body": "Auf dieser Basis der komplette E-Commerce in Figma: Startseite, Übersicht, Produktseite, Rezepte und die Unternehmensseiten. Die Navigation ist eine Komponente mit eigenen Zuständen — die Menüs öffnen sich wirklich und jeder Link führt zu seinem Screen. Der Prototyp unten ist die echte Datei, kein Video."
+        "body": "Auf dieser Basis der komplette E-Commerce in Figma: Startseite, Übersicht, Produktseite, Rezepte und die Unternehmensseiten. Die Navigation ist eine Komponente mit eigenen Zuständen — die Menüs öffnen sich wirklich und jeder Link führt zu seinem Screen. Unten lassen sich die kompletten Seiten durchscrollen, genau so, wie sie entworfen wurden."
       }
     },
     "dropson-platform": {

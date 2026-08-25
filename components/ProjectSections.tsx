@@ -4,6 +4,9 @@ import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import Image from 'next/image'
 import FigmaPrototype from '@/components/FigmaPrototype'
+import ScreenDemo from '@/components/ScreenDemo'
+import PageViewer from '@/components/PageViewer'
+import { demos, pageViewers } from '@/lib/demos'
 import type { ProjectSection } from '@/lib/projects'
 
 /** Copy resolved on the server, so this component never touches the message tree */
@@ -23,6 +26,8 @@ export interface SectionLabels {
   tapToEnlarge: string
   prototype: string
   prototypeHint: string
+  pagesHeading: string
+  pagesHint: string
   prototypeFullscreen: string
   prototypeOpen: string
 }
@@ -178,6 +183,31 @@ export default function ProjectSections({ sections, labels, siteUrl }: Props) {
                   </div>
                 ))}
               </div>
+            </div>
+          )}
+
+          {/* Full-page designs, scrolled inside a browser window */}
+          {section.pageViewer && pageViewers[section.pageViewer] && (
+            <div className="mb-6">
+              <PageViewer
+                pages={pageViewers[section.pageViewer]}
+                heading={labels.pagesHeading}
+                hint={labels.pagesHint}
+                fullscreenLabel={labels.prototypeFullscreen}
+                siteUrl={siteUrl}
+              />
+            </div>
+          )}
+
+          {/* Click-through demo, served from our own screenshots */}
+          {section.demo && demos[section.demo] && (
+            <div className="mb-6">
+              <ScreenDemo
+                demo={demos[section.demo]}
+                heading={labels.prototype}
+                hint={labels.prototypeHint}
+                fullscreenLabel={labels.prototypeFullscreen}
+              />
             </div>
           )}
 

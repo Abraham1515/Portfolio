@@ -227,6 +227,8 @@ export default async function ProjectDetailPage({
               tapToEnlarge: t('tap_to_enlarge'),
               prototype: t('prototype'),
               prototypeHint: t('prototype_hint'),
+              pagesHeading: t('pages_heading'),
+              pagesHint: t('pages_hint'),
               prototypeFullscreen: t('prototype_fullscreen'),
               prototypeOpen: t('prototype_open'),
             }}

@@ -86,7 +86,9 @@
     "type_body": "Texto",
     "screens": "Pantallas",
     "palette_brand": "Paleta de marca",
-    "palette_sections": "Secundarios de sección"
+    "palette_sections": "Secundarios de sección",
+    "pages_heading": "Páginas del diseño",
+    "pages_hint": "Desplázate dentro de la ventana para recorrer cada página entera."
   },
   "project_content": {
     "empty-inbox": "Empty Inbox es un simulador de oficina desarrollado en Godot y publicado bajo mi propio sello, Torrevieja Videogame Studio.\n\nAtiendes la bandeja de Evership: barbacoas que se oxidan, drones que no bucean, zapatillas de la talla que no era. La cola no baja y cada mensaje espera una respuesta que escribes tú, palabra por palabra, en un cuadro de texto.\n\nAsí, el trabajo sería un aburrimiento insoportable. Por eso el equipo de atención al cliente tiene su propio juego: cada mañana se confabulan y eligen una palabra —TEMPEST, GLITCH, la que salga— y usarla pasa a ser obligatorio. No es un reto opcional ni un consejo. Si es la palabra del día, va en tus respuestas.\n\nEl problema es que Quality lee todo lo que sale de tu teclado: apertura, diagnóstico, solución, cierre y ortografía, punto por punto. Así que no basta con colar la palabra, hay que colarla sin que la respuesta se resienta. Si canta, Quality te lo cobra en puntos.\n\nSaldrá en Steam para PC y Mac. En desarrollo, fecha de lanzamiento por anunciar.",
@@ -136,7 +138,7 @@
       },
       "uxui": {
         "title": "De la identidad a una tienda que se puede recorrer",
-        "body": "Sobre esa base, el e-commerce completo diseñado en Figma: home, listado, ficha de producto, recetas y páginas corporativas. La navegación es un componente con estados propios, así que los desplegables se abren y cada enlace lleva a su pantalla de verdad. El prototipo de abajo es el archivo real, no un vídeo."
+        "body": "Sobre esa base, el e-commerce completo diseñado en Figma: home, listado, ficha de producto, recetas y páginas corporativas. La navegación es un componente con estados propios, así que los desplegables se abren y cada enlace lleva a su pantalla de verdad. Abajo puedes recorrer las páginas completas, tal y como se diseñaron."
       }
     },
     "dropson-platform": {

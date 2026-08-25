@@ -86,7 +86,9 @@
     "type_body": "Body",
     "screens": "Screens",
     "palette_brand": "Brand palette",
-    "palette_sections": "Section secondaries"
+    "palette_sections": "Section secondaries",
+    "pages_heading": "Design pages",
+    "pages_hint": "Scroll inside the window to walk through each full page."
   },
   "project_content": {
     "empty-inbox": "Empty Inbox is an office simulator built in Godot and released under my own label, Torrevieja Videogame Studio.\n\nYou work the Evership inbox: barbecues going rusty, drones that refuse to dive, sneakers in the wrong size. The queue never shortens, and every message waits for a reply you write yourself, word by word, in a text box.\n\nLeft at that, the job would be unbearably dull. So the support team has a game of its own: every morning they conspire and pick a word — TEMPEST, GLITCH, whatever comes up — and using it becomes mandatory. Not an optional challenge, not a suggestion. If it's the word of the day, it goes in your replies.\n\nThe trouble is that Quality reads everything that leaves your keyboard: opening, diagnosis, solution, closing and spelling, point by point. So slipping the word in isn't enough — it has to go in without the reply suffering for it. If it sticks out, Quality charges you for it.\n\nComing to Steam for PC and Mac. In development, release date to be announced.",
@@ -136,7 +138,7 @@
       },
       "uxui": {
         "title": "From identity to a storefront you can walk through",
-        "body": "On that foundation, the full e-commerce designed in Figma: home, listing, product page, recipes and the corporate pages. Navigation is a component with its own states, so the dropdowns actually open and every link goes to its real screen. The prototype below is the live file, not a video."
+        "body": "On that foundation, the full e-commerce designed in Figma: home, listing, product page, recipes and the corporate pages. Navigation is a component with its own states, so the dropdowns actually open and every link goes to its real screen. Below you can scroll through the full pages, exactly as they were designed."
       }
     },
     "dropson-platform": {
