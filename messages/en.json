@@ -128,7 +128,10 @@
     "iscalis": "Branding for a law firm. Clean, elegant, and contemporary identity conveying professionalism and trust.",
     "la-vieja-calle": "Restaurant branding conveying a classic, premium identity inspired by traditional cuisine and refined dining.",
     "lunn": "Branding for a dental laboratory. Clean, modern, and professional — emphasizing precision and trust.",
-    "dropson-platform": "Internal marketing platform designed and built end-to-end: lead capture, contact database, CRM pipeline, landing builder, email templates and campaign analytics. In production and in daily use."
+    "dropson-platform": "Internal marketing platform designed and built end-to-end: lead capture, contact database, CRM pipeline, landing builder, email templates and campaign analytics. In production and in daily use.",
+    "dropson-marketing": "Internal AI marketing suite designed and built end-to-end: SEO articles for WordPress, technical diagrams, image and video generation, voice-overs, brochures, lead cleaning and document translation in a single hub.",
+    "dropson-zonapro": "B2B portal for installers and distributors designed and built end-to-end: EMI sizing calculators, video training, technical documentation, an AI assistant and an admin panel with permissions and usage analytics.",
+    "dropson-react": "Migration of Dropson's corporate website from WordPress + Kadence to React: the same brand and content, now built on custom components, with an applications slider, interactive charts, technical forms and three languages."
   },
   "project_sections": {
     "biocomercio": {
@@ -160,7 +163,73 @@
       "platform": {
         "eyebrow": "The outcome",
         "title": "From one every two weeks to three or four a week",
-        "body": "Landings Center brings the whole cycle into one place: build the landing, capture the lead, sort it into a CRM pipeline, keep reusable audiences, compose the email template, send the campaign and measure the result. Fourteen sections marketing uses daily without going through me.\n\nThe team went from publishing one landing page every two weeks to three or four a week — roughly seven times more, with the same headcount. Adoption was organic: I proposed it, management approved it, and marketing saw the upside on its own. It keeps growing in scope.\n\nThe demo below is the real product, and it is navigable. Data is blurred for privacy."
+        "body": "Landings Center brings the whole cycle into one place: build the landing, capture the lead, sort it into a CRM pipeline, keep reusable audiences, compose the email template, send the campaign and measure the result. Fifteen sections marketing uses daily without going through me.\n\nThe team went from publishing one landing page every two weeks to three or four a week — roughly seven times more, with the same headcount. Adoption was organic: I proposed it, management approved it, and marketing saw the upside on its own. It keeps growing in scope.\n\nThe demo below is the real product, and it is navigable. Data is blurred for privacy."
+      }
+    },
+    "dropson-marketing": {
+      "problem": {
+        "eyebrow": "The challenge",
+        "title": "Lots of content, a small team",
+        "body": "Marketing at Dropson is a handful of people for a technical catalogue and several markets. Every week the same things were needed: blog articles in Spanish, French and English, product photos in context, short videos for social media, voice-overs, trade-fair brochures, installation diagrams for the sales team, and LinkedIn lead lists that arrived from Phantom Buster full of duplicates.\n\nEach piece came out of a different tool — a generic AI chat, Canva, a video editor, a translator, a spreadsheet — and none of them knew anything about the products. The result was slow, expensive whenever an agency had to step in and, in a technical field, risky: a generic AI makes up data with great confidence."
+      },
+      "decision": {
+        "eyebrow": "The decision",
+        "title": "One tool per job, one place",
+        "body": "Rather than looking for a suite that did everything halfway, I proposed an internal hub with a tool built for each concrete job in the department: WordPress AI Writer and Wordpress Genius for the blog, Technical Diagrams, Image Generator, Video Generator and Video Studio, Voice-over, Brochure Studio, Lead Cleaner and Document Translator.\n\nThey all share accounts, roles and AI providers configured from a single admin panel, and they draw on the same product knowledge bases. I prototyped and built it with Lovable on top of Google's models (Gemini, Imagen, Veo and Gemini TTS), which let me iterate tool by tool with the team using them from day one."
+      },
+      "tension": {
+        "eyebrow": "The tension",
+        "title": "AI that helps without making things up",
+        "body": "Generating fast is easy; generating something you can publish in a regulated sector is not. So every tool has its own brake. Genius writes from knowledge bases validated by the technical team. Technical Diagrams doesn't draw with AI: it snaps calibrated parts onto a grid. Document Translator enforces a mandatory glossary and keeps the original layout. Lead Cleaner deduplicates locally before classifying against a target profile written in plain language.\n\nCost is visible before you click, too: the storyboard estimates what each video will cost and Video Studio shows what each project has spent. AI speeds things up; the decisions stay with the team."
+      },
+      "platform": {
+        "eyebrow": "The result",
+        "title": "Ten tools, one flow",
+        "body": "Dropson Marketing brings the department's content cycle into a single hub: from the SEO article exported to WordPress with images and metadata, to the installation diagram, the trade-fair brochure, the spot with generated actors and its voice-over, the translation for each market and the lead list ready for prospecting.\n\nThe demo below is the real application and you can click through it. Form texts are sample content, account data is blurred, and no generation was run to take the screenshots."
+      }
+    },
+    "dropson-zonapro": {
+      "problem": {
+        "eyebrow": "The challenge",
+        "title": "The installer decides on site",
+        "body": "The person who picks an anti-scale system for a real installation isn't the end customer: it's the installer, or the distributor who supplies them. And they decide in a hurry, on site or over the phone, with very concrete questions: which model for this flow rate, how it's fitted, where the datasheet in their language is.\n\nUntil then, that information was scattered across PDFs sent by email, standalone videos and calls to the technical team. Every question went through a person, and every new market multiplied the problem."
+      },
+      "decision": {
+        "eyebrow": "The decision",
+        "title": "A professional area, not another website",
+        "body": "I proposed a private area built only for professionals, invitation-only, with permissions per user and per distributor. Inside: calculators that size the system from the regulations and the installation data — domestic hot water, communal showers, pools and cooling towers —, Dropson Academy with training videos, DropsonBOX with technical and sales documentation organised by language, and a virtual assistant that answers questions about the products.\n\nEverything shares the same account, the same language switcher and the same admin panel, where users can be signed up at a trade fair in seconds, each user's visible modules are decided, and update announcements are published."
+      },
+      "tension": {
+        "eyebrow": "The tension",
+        "title": "Autonomy without losing technical judgement",
+        "body": "Giving installers autonomy can't mean they get it wrong more often. So the calculators don't guess: they apply the flow rates from the HS4 regulation, simultaneity coefficients and each system's real performance window for the water hardness. The assistant only answers from a vector knowledge base built on approved documentation, and new modules ship first as beta, visible to admins only.\n\nAnd what isn't measured doesn't improve: usage analytics show which modules get opened, which calculations end in a report and which users need support."
+      },
+      "platform": {
+        "eyebrow": "The result",
+        "title": "From calculation to report, in the installer's language",
+        "body": "Zona Pro gathers in a single login everything a professional needs to specify a Dropson system: size it, understand how it's installed, download its datasheet and get answers from the assistant, in several languages. For Dropson it's also a measurable channel with its distributors, with a loyalty programme (Elite) that rewards registered installations.\n\nThe demo below is the real application and you can click through it. Calculator projects are sample data, and user and customer names, emails and faces are blurred."
+      }
+    },
+    "dropson-react": {
+      "problem": {
+        "eyebrow": "The challenge",
+        "title": "Recent, but already falling short",
+        "body": "The previous site dated from 2024: I built it in WordPress with Kadence, and it's also in this portfolio. It did its job, but every change went through the visual page builder, every new feature was one more plugin to maintain and update, and the product pages, which should look alike, had drifted apart section by section.\n\nWhat the site needed was no longer faster page building: it was pieces a WordPress theme doesn't ship with, like a flow-rate curve you read by hovering, a form that collects an installation's technical data or a filter diagram you explore by clicking."
+      },
+      "decision": {
+        "eyebrow": "The decision",
+        "title": "Moving to React without changing the brand",
+        "body": "I proposed rebuilding it in React, keeping the identity, copy and structure that already worked. The header, footer, application sheets and calls to action become shared components, so the seven product pages are built from the same pieces and cannot drift out of line.\n\nOn top of that came the interactive parts: the home slider with one slide per application, the flow-rate-by-water-hardness chart for each EMI unit, the diagram of what the Filter Can retains, the anti-scale study form with its inventory of sanitary fixtures, and the contact page with the sales team by market. All in Spanish, French and English."
+      },
+      "tension": {
+        "eyebrow": "The tension",
+        "title": "Rebuilding without losing what already worked",
+        "body": "A migration can't cost search rankings. Product routes stay the same, every page keeps its own title and description, and the blog stays in WordPress, where the team was already comfortable publishing: the new site links to it instead of forcing years of articles to move.\n\nThe other tension was weight. More interaction couldn't mean a slower site, so images are served in modern formats and on demand, and videos only load when they're about to be watched."
+      },
+      "platform": {
+        "eyebrow": "The result",
+        "title": "A small site you can walk through end to end",
+        "body": "Eleven pages sharing one system: home, company, technology, five applications, the Filter Can, the anti-scale study and contact. A change to a component reaches all of them at once, and adding a new application means assembling a page from pieces that already exist.\n\nThe demo below holds every page in full in Spanish, French and English: scroll inside the frame to see it all, switch language from the selector and use the menu, the slider and the buttons as on the real site. The names of reviewers and the photos and details of the sales team are blurred."
       }
     }
   }

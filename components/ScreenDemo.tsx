@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Image from 'next/image'
-import { HiArrowsExpand } from 'react-icons/hi'
-import type { Demo } from '@/lib/demos'
+import { HiArrowsExpand, HiChevronDown } from 'react-icons/hi'
+import type { Demo, DemoHotspot } from '@/lib/demos'
 
 interface Props {
   demo: Demo
@@ -15,7 +15,9 @@ interface Props {
 export default function ScreenDemo({ demo, heading, hint, fullscreenLabel }: Props) {
   const [current, setCurrent] = useState(0)
   const [revealHotspots, setRevealHotspots] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
   const frame = useRef<HTMLDivElement>(null)
+  const scroller = useRef<HTMLDivElement>(null)
 
   const screen = demo.screens[current]
   const indexById = useMemo(() => {
@@ -52,11 +54,44 @@ export default function ScreenDemo({ demo, heading, hint, fullscreenLabel }: Pro
     return () => el.removeEventListener('keydown', onKey as EventListener)
   }, [step])
 
+  // Every screen opens at the top, like a fresh page load
+  useEffect(() => {
+    scroller.current?.scrollTo({ top: 0 })
+    setScrolled(false)
+  }, [current])
+
   const pct = (value: number, total: number) => `${(value / total) * 100}%`
+
+  const screenHeight = screen.height ?? demo.baseHeight
+  const tall = screenHeight > demo.baseHeight
+  const sticky = tall ? (demo.stickyTop ?? 0) : 0
 
   const hotspots = [...demo.shared, ...(screen.hotspots ?? [])]
     // A screen never links to itself
     .filter((h) => h.to !== screen.id)
+  // Hotspots inside the fixed header travel with it while the page scrolls
+  const pinned = hotspots.filter((h) => h.y + h.h <= sticky)
+  const inPage = hotspots.filter((h) => h.y + h.h > sticky)
+
+  const renderHotspot = (h: DemoHotspot, boxHeight: number) => (
+    <button
+      key={`${h.to}-${h.label}-${h.y}`}
+      onClick={() => goTo(h.to)}
+      aria-label={h.label}
+      title={h.label}
+      // A ring hints that the region is clickable without tinting the
+      // whole sidebar, which read as an error state
+      className={`absolute rounded-[3px] transition-all duration-150 hover:bg-accent/20 ${
+        revealHotspots ? 'ring-1 ring-inset ring-accent/25' : ''
+      }`}
+      style={{
+        left: pct(h.x, demo.baseWidth),
+        top: pct(h.y, boxHeight),
+        width: pct(h.w, demo.baseWidth),
+        height: pct(h.h, boxHeight),
+      }}
+    />
+  )
 
   return (
     <div>
@@ -77,7 +112,7 @@ export default function ScreenDemo({ demo, heading, hint, fullscreenLabel }: Pro
             <span className="w-3 h-3 rounded-full bg-[#28C840]" />
           </div>
           <div className="flex-1 max-w-sm mx-auto px-3 py-1 rounded-full bg-bg border border-border text-muted text-[11px] text-center truncate">
-            Landings Center · {screen.label}
+            {demo.title} · {screen.label}
           </div>
           <div className="w-14 hidden sm:block" />
         </div>
@@ -91,35 +126,54 @@ export default function ScreenDemo({ demo, heading, hint, fullscreenLabel }: Pro
           onMouseEnter={() => setRevealHotspots(true)}
           onMouseLeave={() => setRevealHotspots(false)}
         >
-          <Image
-            src={screen.src}
-            alt={screen.label}
-            fill
-            className="object-cover"
-            sizes="(min-width: 1280px) 1100px, 100vw"
-            priority={current === 0}
-            unoptimized
-          />
+          <div
+            ref={scroller}
+            className={`absolute inset-0 ${tall ? 'overflow-y-auto' : 'overflow-hidden'}`}
+            style={tall ? { scrollbarWidth: 'thin' } : undefined}
+            onScroll={(e) => setScrolled(e.currentTarget.scrollTop > 40)}
+          >
+            {sticky > 0 && (
+              // Same capture, cropped to the header band and pinned. The negative
+              // margin (a % of width, like the aspect ratio) lays it over the page
+              // instead of pushing the page down.
+              <div
+                className="sticky top-0 z-10"
+                style={{
+                  aspectRatio: `${demo.baseWidth}/${sticky}`,
+                  marginBottom: `-${(sticky / demo.baseWidth) * 100}%`,
+                  backgroundImage: `url(${screen.src})`,
+                  backgroundSize: '100% auto',
+                  backgroundPosition: 'top',
+                }}
+              >
+                {pinned.map((h) => renderHotspot(h, sticky))}
+              </div>
+            )}
+            <div
+              className="relative w-full"
+              style={{ aspectRatio: `${demo.baseWidth}/${screenHeight}` }}
+            >
+              <Image
+                src={screen.src}
+                alt={screen.label}
+                fill
+                className="object-cover"
+                sizes="(min-width: 1280px) 1100px, 100vw"
+                priority={current === 0}
+                unoptimized
+              />
+              {(sticky > 0 ? inPage : hotspots).map((h) => renderHotspot(h, screenHeight))}
+            </div>
+          </div>
 
-          {hotspots.map((h) => (
-            <button
-              key={`${h.to}-${h.label}-${h.y}`}
-              onClick={() => goTo(h.to)}
-              aria-label={h.label}
-              title={h.label}
-              // A ring hints that the region is clickable without tinting the
-              // whole sidebar, which read as an error state
-              className={`absolute rounded-[3px] transition-all duration-150 hover:bg-accent/20 ${
-                revealHotspots ? 'ring-1 ring-inset ring-accent/25' : ''
-              }`}
-              style={{
-                left: pct(h.x, demo.baseWidth),
-                top: pct(h.y, demo.baseHeight),
-                width: pct(h.w, demo.baseWidth),
-                height: pct(h.h, demo.baseHeight),
-              }}
-            />
-          ))}
+          {tall && !scrolled && (
+            <span
+              aria-hidden
+              className="pointer-events-none absolute bottom-3 left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-black/55 text-white flex items-center justify-center animate-bounce"
+            >
+              <HiChevronDown size={18} />
+            </span>
+          )}
         </div>
 
         {/* Tour controls */}

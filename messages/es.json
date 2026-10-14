@@ -128,7 +128,10 @@
     "iscalis": "Branding para un despacho de abogados. Identidad limpia y contemporánea que transmite profesionalidad y confianza.",
     "la-vieja-calle": "Branding para un restaurante. Identidad clásica y premium inspirada en la cocina tradicional y la gastronomía refinada.",
     "lunn": "Branding para un laboratorio dental. Identidad moderna y profesional que enfatiza la precisión y la confianza.",
-    "dropson-platform": "Plataforma interna de marketing diseñada y construida de principio a fin: captura de leads, base de contactos, pipeline CRM, creador de landings, plantillas de email y analítica de campañas. En producción y en uso diario."
+    "dropson-platform": "Plataforma interna de marketing diseñada y construida de principio a fin: captura de leads, base de contactos, pipeline CRM, creador de landings, plantillas de email y analítica de campañas. En producción y en uso diario.",
+    "dropson-marketing": "Suite interna de marketing con IA diseñada y construida de principio a fin: artículos SEO para WordPress, esquemas técnicos, generación de imágenes y vídeo, locuciones, folletos, limpieza de leads y traducción de documentos en un único hub.",
+    "dropson-zonapro": "Portal B2B para instaladores y distribuidores diseñado y construido de principio a fin: calculadoras de dimensionado EMI, formación en vídeo, documentación técnica, asistente de IA y un panel de administración con permisos y analítica de uso.",
+    "dropson-react": "Migración de la web corporativa de Dropson de WordPress + Kadence a React: la misma marca y el mismo contenido, ahora sobre componentes propios, con slider de aplicaciones, gráficas interactivas, formularios técnicos y tres idiomas."
   },
   "project_sections": {
     "biocomercio": {
@@ -160,7 +163,73 @@
       "platform": {
         "eyebrow": "El resultado",
         "title": "De una cada dos semanas a tres o cuatro por semana",
-        "body": "Landings Center reúne el ciclo completo en un sitio: crear la landing, capturar el lead, clasificarlo en un pipeline CRM, guardar audiencias reutilizables, montar la plantilla de email, lanzar la campaña y medir el resultado. Catorce secciones que marketing usa a diario sin pasar por mí.\n\nEl equipo pasó de publicar una landing cada dos semanas a tres o cuatro por semana: unas siete veces más, con la misma gente. La adopción fue orgánica —lo propuse, dirección lo aprobó y marketing le vio la ventaja sola—, y sigue creciendo en funcionalidades.\n\nLa demo de aquí abajo es el producto real y se navega. Los datos están difuminados por privacidad."
+        "body": "Landings Center reúne el ciclo completo en un sitio: crear la landing, capturar el lead, clasificarlo en un pipeline CRM, guardar audiencias reutilizables, montar la plantilla de email, lanzar la campaña y medir el resultado. Quince secciones que marketing usa a diario sin pasar por mí.\n\nEl equipo pasó de publicar una landing cada dos semanas a tres o cuatro por semana: unas siete veces más, con la misma gente. La adopción fue orgánica —lo propuse, dirección lo aprobó y marketing le vio la ventaja sola—, y sigue creciendo en funcionalidades.\n\nLa demo de aquí abajo es el producto real y se navega. Los datos están difuminados por privacidad."
+      }
+    },
+    "dropson-marketing": {
+      "problem": {
+        "eyebrow": "El reto",
+        "title": "Mucho contenido, poco equipo",
+        "body": "Marketing en Dropson son pocas personas para un catálogo técnico y varios mercados. Cada semana hacía falta lo mismo: artículos para el blog en español, francés e inglés, fotos de producto en contexto, vídeos cortos para redes, locuciones, folletos para ferias, esquemas de instalación para el equipo comercial y listas de leads de LinkedIn que llegaban de Phantom Buster llenas de duplicados.\n\nCada pieza salía de una herramienta distinta —un chat de IA genérico, Canva, un editor de vídeo, un traductor, una hoja de cálculo— y ninguna sabía nada de los productos. El resultado era lento, caro cuando había que tirar de agencia y, en un sector técnico, arriesgado: una IA genérica inventa datos con mucha seguridad."
+      },
+      "decision": {
+        "eyebrow": "La decisión",
+        "title": "Una herramienta por tarea, un solo sitio",
+        "body": "En lugar de buscar una suite que lo hiciera todo a medias, planteé un hub interno con una herramienta pensada para cada trabajo concreto del departamento: WordPress AI Writer y Wordpress Genius para el blog, Esquemas Técnicos, Image Generator, Video Generator y Video Studio, Voz en off, Brochure Studio, Lead Cleaner y Document Translator.\n\nTodas comparten cuentas, roles y proveedores de IA configurados desde un único panel de administración, y se apoyan en las mismas bases de conocimiento sobre los productos. Lo prototipé y lo construí con Lovable sobre los modelos de Google (Gemini, Imagen, Veo y Gemini TTS), lo que me permitió iterar herramienta a herramienta con el equipo usándolas desde el primer día."
+      },
+      "tension": {
+        "eyebrow": "La tensión",
+        "title": "Que la IA ayude sin inventar",
+        "body": "Generar rápido es fácil; generar algo que se pueda publicar en un sector regulado, no. Por eso cada herramienta lleva su propio freno. Genius escribe a partir de bases de conocimiento validadas por el equipo técnico. Esquemas Técnicos no dibuja con IA: encaja piezas calibradas sobre una rejilla. Document Translator respeta un glosario obligatorio y la maquetación original. Lead Cleaner deduplica en local antes de clasificar contra un perfil objetivo escrito en lenguaje natural.\n\nEl coste también se ve antes de pulsar: el storyboard estima cuánto costará cada vídeo y Video Studio muestra lo gastado en cada proyecto. La IA acelera; las decisiones siguen siendo del equipo."
+      },
+      "platform": {
+        "eyebrow": "El resultado",
+        "title": "Diez herramientas, un mismo flujo",
+        "body": "Dropson Marketing reúne en un solo hub el ciclo de contenido del departamento: del artículo SEO exportado a WordPress con imágenes y metadatos, al esquema de instalación, el folleto de feria, el spot con actores generados y su locución, la traducción a cada mercado y la lista de leads lista para prospectar.\n\nLa demo de aquí abajo es la aplicación real y se navega. Los textos de los formularios son de ejemplo, los datos de cuentas están difuminados y no se lanzó ninguna generación para hacer las capturas."
+      }
+    },
+    "dropson-zonapro": {
+      "problem": {
+        "eyebrow": "El reto",
+        "title": "El instalador decide en la obra",
+        "body": "Quien elige un equipo antical en una instalación real no es el cliente final: es el instalador o el distribuidor que le suministra. Y lo decide con prisa, en la obra o al teléfono, con dudas muy concretas: qué modelo para este caudal, cómo se monta, dónde está la ficha técnica en su idioma.\n\nHasta entonces esa información vivía repartida entre PDFs enviados por email, vídeos sueltos y llamadas al equipo técnico. Cada consulta pasaba por una persona, y cada mercado nuevo multiplicaba el problema."
+      },
+      "decision": {
+        "eyebrow": "La decisión",
+        "title": "Un área profesional, no una web más",
+        "body": "Propuse una zona privada pensada solo para el profesional, con acceso por invitación y permisos por usuario y por distribuidor. En ella, calculadoras que dimensionan el equipo según la normativa y los datos de la instalación —ACS, duchas colectivas, piscinas y torres de refrigeración—, Dropson Academy con formaciones en vídeo, DropsonBOX con la documentación técnica y comercial organizada por idioma, y un asistente virtual que responde sobre los productos.\n\nTodo comparte la misma cuenta, el mismo selector de idioma y el mismo panel de administración, desde el que se dan de alta usuarios en una feria en segundos, se decide qué módulos ve cada uno y se publican avisos de novedades."
+      },
+      "tension": {
+        "eyebrow": "La tensión",
+        "title": "Autonomía sin perder el criterio técnico",
+        "body": "Dar autonomía al instalador no puede significar que acierte menos. Por eso las calculadoras no sugieren a ojo: aplican los caudales de la normativa HS4, los coeficientes de simultaneidad y la ventana de rendimiento real de cada equipo según la dureza del agua. El asistente solo responde a partir de una base de conocimiento vectorizada con la documentación aprobada, y los módulos nuevos se publican primero en beta, visibles solo para administradores.\n\nY lo que no se mide no mejora: la analítica de uso muestra qué módulos se abren, qué cálculos acaban en informe y qué usuarios necesitan acompañamiento."
+      },
+      "platform": {
+        "eyebrow": "El resultado",
+        "title": "Del cálculo al informe, en el idioma del instalador",
+        "body": "Zona Pro reúne en un solo acceso todo lo que el profesional necesita para prescribir un equipo Dropson: dimensionarlo, entender cómo se instala, descargar su ficha y resolver dudas con el asistente, en varios idiomas. Para Dropson es además un canal medible con sus distribuidores, con un programa de fidelización (Elite) que premia las instalaciones registradas.\n\nLa demo de aquí abajo es la aplicación real y se navega. Los proyectos de las calculadoras son de ejemplo y los nombres, emails y caras de usuarios y clientes están difuminados."
+      }
+    },
+    "dropson-react": {
+      "problem": {
+        "eyebrow": "El reto",
+        "title": "Reciente, pero ya se quedaba corta",
+        "body": "La web anterior era de 2024: la monté en WordPress con Kadence y también está en este portfolio. Cumplía su papel, pero cada cambio pasaba por el maquetador visual, cada función nueva era un plugin más que mantener y actualizar, y las páginas de producto, que deberían parecerse, se habían ido separando sección a sección.\n\nLo que la web necesitaba ya no era maquetar más rápido: eran piezas que un tema de WordPress no da de serie, como una curva de caudal que se lee al pasar el ratón, un formulario que recoja los datos técnicos de una instalación o un diagrama del filtro que se explora pulsando."
+      },
+      "decision": {
+        "eyebrow": "La decisión",
+        "title": "Pasarla a React sin cambiar de marca",
+        "body": "Propuse rehacerla en React, conservando la identidad, los textos y la estructura que ya funcionaban. La cabecera, el pie, las fichas de aplicación y las llamadas a la acción pasan a ser componentes compartidos, así que las siete páginas de producto se construyen con las mismas piezas y no pueden desalinearse.\n\nSobre esa base entraron las partes interactivas: el slider de la portada con una diapositiva por aplicación, la gráfica de caudal según la dureza del agua de cada equipo EMI, el diagrama de lo que retiene la Lata Filtrante, el formulario de estudio antical con el inventario de aparatos sanitarios y la página de contacto con el equipo comercial por mercado. Todo en español, francés e inglés."
+      },
+      "tension": {
+        "eyebrow": "La tensión",
+        "title": "Rehacerla sin perder lo que ya funcionaba",
+        "body": "Una migración no puede costar posicionamiento. Las rutas de producto se mantienen, cada página conserva su título y su descripción propios, y el blog sigue en WordPress, donde el equipo ya publicaba con comodidad: la web nueva enlaza con él en lugar de obligar a migrar años de artículos.\n\nLa otra tensión era el peso. Más interacción no podía significar una web más lenta, así que las imágenes se sirven en formatos modernos y bajo demanda, y los vídeos solo se cargan cuando se van a ver."
+      },
+      "platform": {
+        "eyebrow": "El resultado",
+        "title": "Una web pequeña que se recorre entera",
+        "body": "Once páginas que comparten un mismo sistema: portada, empresa, tecnología, cinco aplicaciones, la Lata Filtrante, el estudio antical y contacto. Un cambio en un componente llega a todas a la vez, y añadir una aplicación nueva es montar una página con piezas que ya existen.\n\nLa demo de aquí abajo recoge cada página completa en español, francés e inglés: desplázate dentro del marco para verla entera, cambia de idioma desde el selector y usa el menú, el slider y los botones como en la web real. Los nombres de quienes dejaron reseñas y las fotos y datos del equipo comercial están difuminados."
       }
     }
   }

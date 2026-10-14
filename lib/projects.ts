@@ -378,7 +378,7 @@ export const projects: Project[] = [
       'Internal marketing platform designed and built end-to-end: lead capture, contact database, CRM pipeline, landing builder, email templates and campaign analytics.',
     category: 'ux-ui',
     categories: ['development'],
-    image: '/assets/Projects/dropson-platform/landingcenter.png',
+    image: '/assets/Projects/dropson-platform/screens/dashboard.webp',
     logo: '/assets/Design/dropson.png',
     tags: ['Figma', 'React', 'UX/UI', 'Product'],
     sections: [
@@ -389,8 +389,83 @@ export const projects: Project[] = [
         kind: 'ux-ui',
         key: 'platform',
         narrativeEyebrow: true,
-        // No gallery: the demo above already walks through all twenty screens
+        // No gallery: the demo above already walks through every screen
         demo: 'landings-center',
+      },
+    ],
+  },
+  {
+    id: 'dropson-marketing',
+    // Same treatment as Landings Center: out of the grid, reachable only by link
+    hidden: true,
+    unlisted: true,
+    title: 'Dropson Marketing',
+    description:
+      'Internal AI marketing suite: SEO articles for WordPress, technical diagrams, image and video generation, voice-over, brochures, lead cleaning and document translation in one hub.',
+    category: 'ux-ui',
+    categories: ['development'],
+    image: '/assets/Projects/dropson-marketing/screens/home.webp',
+    logo: '/assets/Design/dropson.png',
+    tags: ['React', 'Generative AI', 'UX/UI', 'Product'],
+    sections: [
+      { kind: 'ux-ui', key: 'problem', narrativeEyebrow: true },
+      { kind: 'ux-ui', key: 'decision', narrativeEyebrow: true },
+      { kind: 'ux-ui', key: 'tension', narrativeEyebrow: true },
+      {
+        kind: 'ux-ui',
+        key: 'platform',
+        narrativeEyebrow: true,
+        demo: 'dropson-marketing',
+      },
+    ],
+  },
+  {
+    id: 'dropson-zonapro',
+    // Same treatment as Landings Center: out of the grid, reachable only by link
+    hidden: true,
+    unlisted: true,
+    title: 'Zona Pro',
+    description:
+      'B2B portal for installers and distributors: EMI sizing calculators, training videos, technical documentation, an AI assistant and an admin panel with permissions and usage analytics.',
+    category: 'ux-ui',
+    categories: ['development'],
+    image: '/assets/Projects/dropson-zonapro/screens/home.webp',
+    logo: '/assets/Design/dropson.png',
+    tags: ['React', 'B2B', 'UX/UI', 'Product'],
+    sections: [
+      { kind: 'ux-ui', key: 'problem', narrativeEyebrow: true },
+      { kind: 'ux-ui', key: 'decision', narrativeEyebrow: true },
+      { kind: 'ux-ui', key: 'tension', narrativeEyebrow: true },
+      {
+        kind: 'ux-ui',
+        key: 'platform',
+        narrativeEyebrow: true,
+        demo: 'dropson-zonapro',
+      },
+    ],
+  },
+  {
+    id: 'dropson-react',
+    // Same treatment as Landings Center: out of the grid, reachable only by link
+    hidden: true,
+    unlisted: true,
+    title: 'Dropson Web',
+    description:
+      "Migration of Dropson's corporate website from WordPress + Kadence to React: the same brand and content on custom components, with an applications slider, interactive charts, technical forms and three languages.",
+    category: 'development',
+    categories: ['ux-ui'],
+    image: '/assets/Projects/dropson-react/screens/cover.webp',
+    logo: '/assets/Design/dropson.png',
+    tags: ['React', 'WordPress migration', 'Web', 'UX/UI'],
+    sections: [
+      { kind: 'ux-ui', key: 'problem', narrativeEyebrow: true },
+      { kind: 'ux-ui', key: 'decision', narrativeEyebrow: true },
+      { kind: 'ux-ui', key: 'tension', narrativeEyebrow: true },
+      {
+        kind: 'ux-ui',
+        key: 'platform',
+        narrativeEyebrow: true,
+        demo: 'dropson-react',
       },
     ],
   },
