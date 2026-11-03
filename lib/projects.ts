@@ -87,6 +87,91 @@ export interface Project {
 export const projects: Project[] = [
   // ── Development ──────────────────────────────────────────────────────────────
   {
+    id: 'licencia-f',
+    title: 'Test Licencia de Armas F',
+    description:
+      'React Native (Expo) app to prepare the theory exam for the Spanish F firearms licence (sport shooting): 212 explained questions, timed mock exams and a psychotechnical practice test.',
+    category: 'development',
+    image: '/assets/Projects/licencia-f/logo.png',
+    heroImage: '/assets/Projects/licencia-f/hero.webp',
+    logo: '/assets/Projects/licencia-f/logo.png',
+    gallery: [
+      '/assets/Projects/licencia-f/mosaico-1.webp',
+      '/assets/Projects/licencia-f/mosaico-2.webp',
+      '/assets/Projects/licencia-f/mosaico-3.webp',
+      '/assets/Projects/licencia-f/mosaico-4.webp',
+      '/assets/Projects/licencia-f/mosaico-5.webp',
+      '/assets/Projects/licencia-f/mosaico-6.webp',
+    ],
+    screenshots: [
+      '/assets/Projects/licencia-f/01-inicio.webp',
+      '/assets/Projects/licencia-f/02-tests-por-temas.webp',
+      '/assets/Projects/licencia-f/03-pregunta-con-foto.webp',
+      '/assets/Projects/licencia-f/04-correccion-explicada.webp',
+      '/assets/Projects/licencia-f/05-consultar-banco.webp',
+      '/assets/Projects/licencia-f/06-simulacro-tema-oscuro.webp',
+      '/assets/Projects/licencia-f/07-inicio-tema-oscuro.webp',
+      '/assets/Projects/licencia-f/08-pregunta-tema-oscuro.webp',
+    ],
+    privateGithub: true,
+    demoLink: 'https://ab-lab.es/licencia-f/',
+    downloads: [
+      {
+        label: 'Apple',
+        url: 'https://apps.apple.com/us/app/test-licencia-de-armas-f/id6826502091',
+      },
+      {
+        label: 'Android',
+        url: 'https://play.google.com/store/apps/details?id=com.abrahamperez.testlicenciaf',
+        comingSoon: true,
+      },
+    ],
+    tags: ['React Native', 'Expo', 'iOS', 'Android'],
+    year: 2026,
+  },
+  {
+    id: 'piloto-drones',
+    title: 'Test Piloto de Drones',
+    description:
+      'Offline React Native (Expo) app to prepare the A1/A3, A2 and STS drone pilot certificates in Spain: 6,211 questions, theory courses, timed mock exams and a revalidation calculator.',
+    category: 'development',
+    image: '/assets/Projects/drones/card.webp',
+    heroImage: '/assets/Projects/drones/showcase.webp',
+    logo: '/assets/Projects/drones/logo.png',
+    gallery: [
+      '/assets/Projects/drones/mosaico-1.webp',
+      '/assets/Projects/drones/mosaico-2.webp',
+      '/assets/Projects/drones/mosaico-3.webp',
+      '/assets/Projects/drones/mosaico-4.webp',
+      '/assets/Projects/drones/mosaico-5.webp',
+      '/assets/Projects/drones/mosaico-6.webp',
+    ],
+    screenshots: [
+      '/assets/Projects/drones/01-inicio.webp',
+      '/assets/Projects/drones/02-inicio-a2.webp',
+      '/assets/Projects/drones/03-configurar-test.webp',
+      '/assets/Projects/drones/04-pregunta-de-test.webp',
+      '/assets/Projects/drones/05-curso-a1a3.webp',
+      '/assets/Projects/drones/06-leccion.webp',
+      '/assets/Projects/drones/07-inicio-tema-oscuro.webp',
+      '/assets/Projects/drones/08-ajustes-tema-oscuro.webp',
+    ],
+    privateGithub: true,
+    demoLink: 'https://ab-lab.es/piloto-drones/',
+    downloads: [
+      {
+        label: 'Android',
+        url: 'https://play.google.com/store/apps/details?id=com.abrahamperez.testdronesaesa',
+      },
+      {
+        label: 'Apple',
+        url: 'https://apps.apple.com/us/app/test-piloto-dron-a1-a3-a2-sts/id6809159442',
+      },
+    ],
+    tags: ['React Native', 'Expo', 'Python', 'iOS', 'Android'],
+    year: 2026,
+  },
+  {
     id: 'empty-inbox',
     title: 'Empty Inbox',
     description:
