@@ -30,9 +30,9 @@ export default function Navbar() {
 
   const links = [
     { href: '/', label: t('home') },
-    { href: '/projects', label: t('work') },
+    { href: '/development', label: t('development') },
+    { href: '/design', label: t('design') },
     { href: '/about', label: t('about') },
-    { href: '/resume', label: t('resume') },
   ]
 
   function getLocalePath(newLocale: Locale) {

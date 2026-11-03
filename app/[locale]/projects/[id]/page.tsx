@@ -49,7 +49,9 @@ export default async function ProjectDetailPage({
   const t = await getTranslations('project_detail')
   const tProjects = await getTranslations('projects')
   const tContent = await getTranslations('project_content')
-  const backHref = locale === 'en' ? '/projects' : `/${locale}/projects`
+  // Back to whichever menu section the project lives under
+  const backPath = project.category === 'development' ? '/development' : '/design'
+  const backHref = locale === 'en' ? backPath : `/${locale}${backPath}`
   const heroImage = project.heroImage ?? project.image
   const gallery = project.gallery ?? []
   const screenshots = project.screenshots ?? []

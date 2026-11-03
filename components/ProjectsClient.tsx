@@ -4,11 +4,21 @@ import { useState } from 'react'
 import { useLocale } from 'next-intl'
 import ProjectCard from '@/components/ProjectCard'
 import { projects, hasCategory, hasDetailPage } from '@/lib/projects'
-import type { ProjectCategory } from '@/lib/projects'
+import type { Project, ProjectCategory } from '@/lib/projects'
 
 type Filter = 'all' | ProjectCategory | 'practice' | `tag:${string}`
 
+/** Which slice of the work a page shows: everything, or one side of the menu */
+export type ProjectScope = 'all' | 'development' | 'design'
+
+function inScope(project: Project, scope: ProjectScope): boolean {
+  if (scope === 'development') return hasCategory(project, 'development')
+  if (scope === 'design') return hasCategory(project, 'ux-ui') || hasCategory(project, 'branding')
+  return true
+}
+
 interface Props {
+  scope?: ProjectScope
   heading: string
   headingAccent: string
   subheading: string
@@ -23,21 +33,11 @@ interface Props {
   filterPractice: string
 }
 
-const visible = projects.filter((p) => !p.hidden)
-/** Archived work is still reachable by tag; unlisted work never is */
-const searchable = projects.filter((p) => !p.unlisted)
-
 /** Tags that already have their own button in the main filter row */
 const primaryTags = ['React', 'React Native', 'Flutter', 'Android']
 
-/** Every other tag in use, so no technology is left without a filter */
-const secondaryTags = Array.from(
-  new Set(searchable.flatMap((p) => p.tags ?? []))
-)
-  .filter((tag) => !primaryTags.includes(tag))
-  .sort((a, b) => a.localeCompare(b))
-
 export default function ProjectsClient({
+  scope = 'all',
   heading,
   headingAccent,
   subheading,
@@ -54,19 +54,42 @@ export default function ProjectsClient({
   const [active, setActive] = useState<Filter>('all')
   const locale = useLocale()
 
+  const visible = projects.filter((p) => !p.hidden && inScope(p, scope))
+  /** Archived work is still reachable by tag; unlisted work never is */
+  const searchable = projects.filter((p) => !p.unlisted && inScope(p, scope))
+  const hasPractice = searchable.some((p) => p.practice)
+
+  /** Every other tag in use, so no technology is left without a filter */
+  const secondaryTags = Array.from(new Set(searchable.flatMap((p) => p.tags ?? [])))
+    .filter((tag) => scope === 'design' || !primaryTags.includes(tag))
+    .sort((a, b) => a.localeCompare(b))
+
   function projectHref(id: string) {
     return locale === 'en' ? `/projects/${id}` : `/${locale}/projects/${id}`
   }
 
-  const filters: { value: Filter; label: string }[] = [
-    { value: 'all', label: filterAll },
-    { value: 'ux-ui', label: filterUxui },
-    { value: 'development', label: filterDev },
-    { value: 'branding', label: filterDesign },
+  const techFilters: { value: Filter; label: string }[] = [
     { value: 'tag:React', label: filterReact },
     { value: 'tag:React Native', label: filterRN },
     { value: 'tag:Flutter', label: filterFlutter },
     { value: 'tag:Android', label: filterAndroid },
+  ]
+  const designFilters: { value: Filter; label: string }[] = [
+    { value: 'ux-ui', label: filterUxui },
+    { value: 'branding', label: filterDesign },
+  ]
+  const filters: { value: Filter; label: string }[] = [
+    { value: 'all', label: filterAll },
+    ...(scope === 'development'
+      ? techFilters
+      : scope === 'design'
+        ? designFilters
+        : [
+            designFilters[0],
+            { value: 'development' as Filter, label: filterDev },
+            designFilters[1],
+            ...techFilters,
+          ]),
   ]
 
   // A tag filter searches every project, so picking a technology also surfaces
@@ -111,16 +134,18 @@ export default function ProjectsClient({
 
         {/* Secondary row: the remaining technologies, in a smaller size */}
         <div className="flex flex-wrap gap-1.5 mb-12">
-          <button
-            onClick={() => setActive('practice')}
-            className={`px-3 py-1 rounded-full text-xs font-medium transition-all duration-200 ${
-              active === 'practice'
-                ? 'bg-accent text-white'
-                : 'border border-border text-muted hover:border-accent hover:text-accent'
-            }`}
-          >
-            {filterPractice}
-          </button>
+          {hasPractice && (
+            <button
+              onClick={() => setActive('practice')}
+              className={`px-3 py-1 rounded-full text-xs font-medium transition-all duration-200 ${
+                active === 'practice'
+                  ? 'bg-accent text-white'
+                  : 'border border-border text-muted hover:border-accent hover:text-accent'
+              }`}
+            >
+              {filterPractice}
+            </button>
+          )}
           {secondaryTags.map((tag) => {
             const value: Filter = `tag:${tag}`
             return (

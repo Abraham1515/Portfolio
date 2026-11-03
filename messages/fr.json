@@ -4,7 +4,9 @@
     "work": "Travaux",
     "about": "À propos",
     "resume": "CV",
-    "contact": "Contact"
+    "contact": "Contact",
+    "development": "Développement",
+    "design": "Design"
   },
   "hero": {
     "bio": "Développeur et designer multidisciplinaire basé à Alicante, Espagne. Je crée des produits numériques où le code et le design travaillent ensemble.",
@@ -42,7 +44,13 @@
     "filter_android": "Android",
     "category_development": "Développement",
     "category_uxui": "UX/UI",
-    "category_branding": "Design & Branding"
+    "category_branding": "Design & Branding",
+    "dev_heading": "Projets de",
+    "dev_heading_accent": "développement",
+    "dev_subheading": "Applications web et mobiles, de l'idée à la production.",
+    "design_heading": "Projets de",
+    "design_heading_accent": "design",
+    "design_subheading": "UX/UI, identité visuelle et branding dans divers secteurs."
   },
   "about": {
     "heading": "À",
