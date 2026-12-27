@@ -3,7 +3,6 @@
     "home": "Startseite",
     "work": "Arbeiten",
     "about": "Über mich",
-    "resume": "Lebenslauf",
     "contact": "Kontakt",
     "development": "Entwicklung",
     "design": "Design"
@@ -68,11 +67,6 @@
     "interest_nature": "Natur erkunden",
     "interest_father": "Vater eines Kindes"
   },
-  "resume": {
-    "heading": "Lebenslauf",
-    "download": "Lebenslauf herunterladen",
-    "print": "Drucken"
-  },
   "project_detail": {
     "prototype": "Interaktiver Prototyp",
     "prototype_hint": "Klick dich durch die Demo wie durch die echte App.",
@@ -108,9 +102,6 @@
     "examen-test-pnb": "Examen Test PNB ist eine mit Flutter entwickelte mobile App zur Vorbereitung auf die offizielle PNB-Prüfung (Patrón de Navegación Básica) in Spanien. Verfügbar für Android und iOS — kostenlos mit Werbung, mit optionalem einmaligen Premium-Upgrade.\n\nDie App enthält über 400 Fragen aus dem offiziellen Prüfungspool, gegliedert in die 7 Themengebiete des Lehrplans. Zu den Funktionen gehören unbegrenzte Übungstests, interaktive Lernkarten für Betonnung, COLREG-Signale und nautische Terminologie, ein vollständig illustriertes Lernmaterial mit Bildern und Diagrammen, ein echter Prüfungssimulator mit 40 zufälligen Fragen und Timer, Fehlerverfolgung zur Identifikation von Schwachstellen sowie vollständige Offline-Nutzung.\n\nDie kostenlose Version umfasst alle Inhalte mit Werbung. Das Premium-Paket (5,99 €, einmalige Zahlung) entfernt die Werbung und bietet lebenslangen Zugang inklusive Updates.\n\nMit Flutter entwickelt für ein reibungsloses natives Erlebnis auf beiden Plattformen.",
     "todo-app": "Todo-App ist eine Aufgabenliste im Windows-95-Look, entwickelt mit React.\n\nSie ermöglicht das Hinzufügen, Abschließen und Löschen von Aufgaben in einer nostalgischen Oberfläche, die das Aussehen des klassischen Betriebssystems originalgetreu nachbildet – inklusive Fenster, Schaltflächen und Typografie.\n\nEin kleines, unterhaltsames Projekt mit Fokus auf Interface-Details und eine saubere Komponentenstruktur.",
     "app-clima": "App-Clima ist eine Wetter-Such-App mit moderner, aufgeräumter Oberfläche, entwickelt mit React.\n\nEinfach eine Stadt eingeben und sofort das aktuelle Wetter sehen – mit einem klaren und responsiven Layout.\n\nEin kompaktes Projekt mit Schwerpunkt auf der Anbindung einer Wetter-API, der Verwaltung asynchroner Zustände und einer flüssigen Benutzererfahrung.",
-    "dropson-web": "Unternehmenswebsite für Dropson, entwickelt mit WordPress und Kadence. Professionelle Darstellung, Barrierefreiheit und einfache Inhaltsverwaltung.",
-    "hiking-routes": "In PHP entwickelte Webplattform zum Entdecken, Teilen und Verwalten von Wanderrouten. Community-Inhalte mit Fokus auf Einfachheit und Benutzerfreundlichkeit.",
-    "veredict": "Android-Quizspiel in Unity, das Trivia mit interaktiven Minispielen kombiniert. Fokus auf Engagement, Progression und Wiederspielbarkeit.",
     "spanish-food": "Branding-Projekt für ein Unternehmen, das spanische Gourmetprodukte in den USA vertreibt.",
     "panaghia": "Branding für eine Konditorei und ein Café in Alcantarilla, Murcia. Inspiriert vom Namensbedeutung: Handwerk, Eleganz und Premium-Qualität.",
     "manolhigos": "Branding für einen Feigenproduzenten aus Almoharín, Extremadura. Handwerkliche, zeitlose Bildsprache, die Herkunft und Qualität betont.",
@@ -137,11 +128,7 @@
     "ingelanz": "Branding für ein Green-Engineering-Unternehmen auf Lanzarote. Nachhaltigkeit, technische Expertise und Umweltverantwortung.",
     "iscalis": "Branding für eine Anwaltskanzlei. Klare, zeitgemäße Identität, die Professionalität und Vertrauen vermittelt.",
     "la-vieja-calle": "Branding für ein Restaurant. Klassische, hochwertige Identität inspiriert von traditioneller Küche und gehobener Gastronomie.",
-    "lunn": "Branding für ein Dentallabor. Moderne, professionelle Identität mit Fokus auf Präzision und Vertrauen.",
-    "dropson-platform": "Interne Marketing-Plattform, end-to-end konzipiert und gebaut: Lead-Erfassung, Kontaktdatenbank, CRM-Pipeline, Landingpage-Builder, E-Mail-Vorlagen und Kampagnen-Analytics. In Produktion und täglich im Einsatz.",
-    "dropson-marketing": "Interne KI-Marketing-Suite, end-to-end konzipiert und gebaut: SEO-Artikel für WordPress, technische Schemata, Bild- und Videogenerierung, Sprachaufnahmen, Broschüren, Lead-Bereinigung und Dokumentübersetzung in einem einzigen Hub.",
-    "dropson-zonapro": "B2B-Portal für Installateure und Händler, end-to-end konzipiert und gebaut: EMI-Auslegungsrechner, Videoschulungen, technische Dokumentation, ein KI-Assistent und ein Admin-Panel mit Berechtigungen und Nutzungsanalyse.",
-    "dropson-react": "Migration der Unternehmenswebsite von Dropson von WordPress + Kadence zu React: dieselbe Marke und derselbe Inhalt, jetzt auf eigenen Komponenten, mit Anwendungs-Slider, interaktiven Diagrammen, technischen Formularen und drei Sprachen."
+    "lunn": "Branding für ein Dentallabor. Moderne, professionelle Identität mit Fokus auf Präzision und Vertrauen."
   },
   "project_sections": {
     "biocomercio": {
@@ -152,94 +139,6 @@
       "uxui": {
         "title": "Von der Identität zum begehbaren Shop",
         "body": "Auf dieser Basis der komplette E-Commerce in Figma: Startseite, Übersicht, Produktseite, Rezepte und die Unternehmensseiten. Die Navigation ist eine Komponente mit eigenen Zuständen — die Menüs öffnen sich wirklich und jeder Link führt zu seinem Screen. Unten lassen sich die kompletten Seiten durchscrollen, genau so, wie sie entworfen wurden."
-      }
-    },
-    "dropson-platform": {
-      "problem": {
-        "eyebrow": "Die Herausforderung",
-        "title": "Eine Landingpage alle zwei Wochen",
-        "body": "Dropsons Landingpages liefen auf WordPress. Auf dem Papier funktionierte das; in der Praxis ging jede Kampagne durch die Entwicklung: Seite bauen, Formular anschließen, Kontakte von Hand exportieren, Ergebnisse in einer Tabelle abgleichen.\n\nDas tatsächliche Tempo lag bei einer Landingpage alle zwei Wochen. Marketing konnte keine Idee testen, ohne die Woche eines Kollegen zu belegen — also schlugen sie keine mehr vor. Das Werkzeug war nicht kaputt: Es war langsam, und diese Langsamkeit fraß die Ideen, bevor sie je erschienen."
-      },
-      "decision": {
-        "eyebrow": "Die Entscheidung",
-        "title": "Das Fahrrad gegen das Auto tauschen",
-        "body": "Ich schlug vor, WordPress zu verlassen und alles in React mit Supabase dahinter neu zu bauen. Keine technische Vorliebe: Unter WordPress bedeutete jede Verbesserung ein weiteres Plugin und eine weitere Abhängigkeit, und die Decke war bereits sichtbar. Mit eigener Basis konnte ich den gesamten Weg gestalten — von der Landingpage zum Lead, vom Lead zur Kampagne, von der Kampagne zur Zahl — statt fremde Teile zusammenzunähen.\n\nIch vertrat das im Wissen, beide Hälften zu übernehmen: Gestaltung und Umsetzung. Das ist der Vorteil, aus beiden Disziplinen zu kommen: nichts musste jemandem übersetzt, nichts über Machbarkeit verhandelt werden. Zwei Monate später war es in Produktion."
-      },
-      "tension": {
-        "eyebrow": "Der Zielkonflikt",
-        "title": "Schnell, ohne Fehler machen zu dürfen",
-        "body": "Dropson behandelt Industriewasser. Ein enges Feld, in dem präzise gesprochen werden muss: eine falsch kalibrierte Aussage über eine Behandlung ist kein Marketing-Tippfehler, sondern ein Problem mit EU-Regulierung. Schneller zu veröffentlichen war der leichte Teil; schneller zu veröffentlichen ohne Genauigkeit zu verlieren, nicht.\n\nDeshalb schreibt die Plattform keine Texte von Grund auf. Sie baut auf bereits freigegebenen Vorlagen auf, und der KI-Assistent dupliziert und übersetzt diese geprüften Inhalte in die Sprache des jeweiligen Marktes, statt sie zu erfinden. Das Tempo entsteht daraus, Arbeit nicht zu wiederholen — nicht daraus, den Anspruch zu senken."
-      },
-      "platform": {
-        "eyebrow": "Das Ergebnis",
-        "title": "Von einer alle zwei Wochen zu drei oder vier pro Woche",
-        "body": "Landings Center bringt den ganzen Zyklus an einen Ort: Landing bauen, Lead erfassen, in eine CRM-Pipeline einsortieren, wiederverwendbare Zielgruppen pflegen, E-Mail-Vorlage bauen, Kampagne senden und das Ergebnis messen. Fünfzehn Bereiche, die Marketing täglich nutzt, ohne über mich zu gehen.\n\nDas Team ging von einer Landingpage alle zwei Wochen auf drei bis vier pro Woche — etwa siebenmal so viele, bei gleicher Besetzung. Die Einführung verlief organisch: Ich schlug es vor, die Leitung stimmte zu, und Marketing erkannte den Vorteil von selbst. Der Funktionsumfang wächst weiter.\n\nDie Demo unten ist das echte Produkt und lässt sich durchklicken. Die Daten sind aus Datenschutzgründen unkenntlich gemacht."
-      }
-    },
-    "dropson-marketing": {
-      "problem": {
-        "eyebrow": "Die Herausforderung",
-        "title": "Viel Content, kleines Team",
-        "body": "Das Marketing bei Dropson besteht aus wenigen Personen für einen technischen Katalog und mehrere Märkte. Jede Woche wurde dasselbe gebraucht: Blogartikel auf Spanisch, Französisch und Englisch, Produktfotos im Einsatz, kurze Videos für Social Media, Sprachaufnahmen, Messebroschüren, Installationsschemata für den Vertrieb und LinkedIn-Leadlisten aus Phantom Buster voller Dubletten.\n\nJedes Stück entstand in einem anderen Tool — einem generischen KI-Chat, Canva, einem Videoeditor, einem Übersetzer, einer Tabelle — und keines wusste etwas über die Produkte. Das Ergebnis war langsam, teuer, sobald eine Agentur einspringen musste, und in einer technischen Branche riskant: Eine generische KI erfindet Daten mit großer Überzeugung."
-      },
-      "decision": {
-        "eyebrow": "Die Entscheidung",
-        "title": "Ein Werkzeug pro Aufgabe, ein Ort",
-        "body": "Statt einer Suite, die alles nur halb kann, habe ich einen internen Hub vorgeschlagen, mit einem Werkzeug für jede konkrete Aufgabe der Abteilung: WordPress AI Writer und Wordpress Genius für den Blog, Technische Schemata, Image Generator, Video Generator und Video Studio, Sprecher-KI, Brochure Studio, Lead Cleaner und Document Translator.\n\nAlle teilen sich Konten, Rollen und KI-Anbieter, die in einem einzigen Admin-Panel konfiguriert werden, und greifen auf dieselben Produkt-Wissensdatenbanken zu. Ich habe es mit Lovable auf Basis der Google-Modelle (Gemini, Imagen, Veo und Gemini TTS) prototypisiert und gebaut. So konnte ich Werkzeug für Werkzeug iterieren, während das Team sie vom ersten Tag an nutzte."
-      },
-      "tension": {
-        "eyebrow": "Das Spannungsfeld",
-        "title": "KI, die hilft, ohne zu erfinden",
-        "body": "Schnell zu generieren ist einfach; etwas zu generieren, das man in einer regulierten Branche veröffentlichen kann, nicht. Deshalb hat jedes Werkzeug seine eigene Bremse. Genius schreibt auf Basis von Wissensdatenbanken, die das Technikteam freigegeben hat. Technische Schemata zeichnet nicht mit KI, sondern setzt kalibrierte Bauteile auf ein Raster. Document Translator erzwingt ein verbindliches Glossar und behält das Originallayout bei. Lead Cleaner dedupliziert lokal, bevor er gegen ein in Alltagssprache beschriebenes Zielprofil klassifiziert.\n\nAuch die Kosten sind vor dem Klick sichtbar: Das Storyboard schätzt, was jedes Video kosten wird, und Video Studio zeigt die Ausgaben pro Projekt. Die KI beschleunigt; die Entscheidungen bleiben beim Team."
-      },
-      "platform": {
-        "eyebrow": "Das Ergebnis",
-        "title": "Zehn Werkzeuge, ein Ablauf",
-        "body": "Dropson Marketing bündelt den Content-Zyklus der Abteilung in einem Hub: vom SEO-Artikel, der mit Bildern und Metadaten nach WordPress exportiert wird, über das Installationsschema, die Messebroschüre und den Spot mit generierten Darstellern samt Sprachaufnahme bis zur Übersetzung für jeden Markt und zur Leadliste, die bereit für die Akquise ist.\n\nDie Demo unten ist die echte Anwendung und lässt sich durchklicken. Die Texte in den Formularen sind Beispielinhalte, Kontodaten sind unkenntlich gemacht, und für die Screenshots wurde keine Generierung gestartet."
-      }
-    },
-    "dropson-zonapro": {
-      "problem": {
-        "eyebrow": "Die Herausforderung",
-        "title": "Der Installateur entscheidet auf der Baustelle",
-        "body": "Wer für eine reale Anlage ein Antikalksystem auswählt, ist nicht der Endkunde, sondern der Installateur oder der Händler, der ihn beliefert. Und er entscheidet unter Zeitdruck, auf der Baustelle oder am Telefon, mit sehr konkreten Fragen: welches Modell für diesen Durchfluss, wie wird es montiert, wo ist das Datenblatt in seiner Sprache.\n\nBis dahin waren diese Informationen auf per E-Mail verschickte PDFs, einzelne Videos und Anrufe beim Technikteam verteilt. Jede Frage lief über eine Person, und jeder neue Markt vervielfachte das Problem."
-      },
-      "decision": {
-        "eyebrow": "Die Entscheidung",
-        "title": "Ein Profibereich, keine weitere Website",
-        "body": "Ich habe einen privaten Bereich nur für Profis vorgeschlagen, mit Zugang auf Einladung und Berechtigungen pro Nutzer und pro Händler. Darin: Rechner, die das Gerät nach Norm und Anlagendaten auslegen — Trinkwarmwasser, Gemeinschaftsduschen, Schwimmbäder und Kühltürme —, Dropson Academy mit Schulungsvideos, DropsonBOX mit technischer und kaufmännischer Dokumentation nach Sprache sortiert und ein virtueller Assistent, der Fragen zu den Produkten beantwortet.\n\nAlles teilt sich dasselbe Konto, dieselbe Sprachauswahl und dasselbe Admin-Panel, in dem sich Messebesucher in Sekunden registrieren lassen, festgelegt wird, welche Module jeder sieht, und Neuigkeiten veröffentlicht werden."
-      },
-      "tension": {
-        "eyebrow": "Das Spannungsfeld",
-        "title": "Selbstständigkeit, ohne das technische Urteil zu verlieren",
-        "body": "Installateuren mehr Selbstständigkeit zu geben, darf nicht heißen, dass sie häufiger danebenliegen. Deshalb schätzen die Rechner nicht: Sie wenden die Durchflüsse der Norm HS4, Gleichzeitigkeitsfaktoren und das reale Leistungsfenster jedes Geräts je nach Wasserhärte an. Der Assistent antwortet nur auf Basis einer vektorisierten Wissensdatenbank aus freigegebener Dokumentation, und neue Module erscheinen zuerst als Beta, nur für Administratoren sichtbar.\n\nUnd was nicht gemessen wird, wird nicht besser: Die Nutzungsanalyse zeigt, welche Module geöffnet werden, welche Berechnungen in einem Bericht enden und welche Nutzer Unterstützung brauchen."
-      },
-      "platform": {
-        "eyebrow": "Das Ergebnis",
-        "title": "Von der Berechnung zum Bericht, in der Sprache des Installateurs",
-        "body": "Zona Pro bündelt in einem Zugang alles, was ein Profi braucht, um ein Dropson-Gerät zu empfehlen: es auszulegen, die Installation zu verstehen, das Datenblatt herunterzuladen und Fragen an den Assistenten zu stellen, in mehreren Sprachen. Für Dropson ist es zugleich ein messbarer Kanal zu den Händlern, mit einem Treueprogramm (Elite), das registrierte Installationen belohnt.\n\nDie Demo unten ist die echte Anwendung und lässt sich durchklicken. Die Projekte in den Rechnern sind Beispieldaten, Namen, E-Mails und Gesichter von Nutzern und Kunden sind unkenntlich gemacht."
-      }
-    },
-    "dropson-react": {
-      "problem": {
-        "eyebrow": "Die Herausforderung",
-        "title": "Neu, aber schon zu knapp",
-        "body": "Die bisherige Website stammte von 2024: Ich hatte sie in WordPress mit Kadence gebaut, sie ist auch in diesem Portfolio. Sie erfüllte ihren Zweck, aber jede Änderung lief über den visuellen Page Builder, jede neue Funktion war ein weiteres Plugin zum Pflegen und Aktualisieren, und die Produktseiten, die einander ähneln sollten, waren Abschnitt für Abschnitt auseinandergedriftet.\n\nWas die Website brauchte, war nicht mehr schnelleres Layouten, sondern Bausteine, die ein WordPress-Theme nicht mitbringt: eine Durchflusskurve, die man per Mouseover abliest, ein Formular, das die technischen Daten einer Anlage erfasst, oder ein Filterdiagramm, das man per Klick erkundet."
-      },
-      "decision": {
-        "eyebrow": "Die Entscheidung",
-        "title": "Wechsel zu React, ohne die Marke zu ändern",
-        "body": "Ich habe vorgeschlagen, sie in React neu zu bauen und dabei Identität, Texte und Struktur zu behalten, die bereits funktionierten. Header, Footer, Anwendungsseiten und Calls to Action werden zu gemeinsamen Komponenten, sodass die sieben Produktseiten aus denselben Bausteinen entstehen und nicht mehr auseinanderlaufen können.\n\nDarauf kamen die interaktiven Teile: der Slider auf der Startseite mit einer Folie pro Anwendung, das Diagramm zum Durchfluss je nach Wasserhärte für jedes EMI-Gerät, das Schaubild dessen, was die Filterdose zurückhält, das Formular für die Kalkschutz-Studie mit dem Bestand an Sanitärobjekten und die Kontaktseite mit dem Vertriebsteam nach Markt. Alles auf Spanisch, Französisch und Englisch."
-      },
-      "tension": {
-        "eyebrow": "Das Spannungsfeld",
-        "title": "Neu bauen, ohne zu verlieren, was funktionierte",
-        "body": "Eine Migration darf keine Rankings kosten. Die Produkt-URLs bleiben gleich, jede Seite behält ihren eigenen Titel und ihre Beschreibung, und der Blog bleibt in WordPress, wo das Team bereits bequem veröffentlichte: Die neue Website verlinkt darauf, statt Jahre an Artikeln umziehen zu müssen.\n\nDas andere Spannungsfeld war das Gewicht. Mehr Interaktion durfte keine langsamere Website bedeuten, deshalb werden Bilder in modernen Formaten und bei Bedarf geladen, und Videos erst dann, wenn sie angesehen werden."
-      },
-      "platform": {
-        "eyebrow": "Das Ergebnis",
-        "title": "Eine kleine Website, die man ganz durchgehen kann",
-        "body": "Elf Seiten, die ein gemeinsames System teilen: Startseite, Unternehmen, Technologie, fünf Anwendungen, die Filterdose, die Kalkschutz-Studie und Kontakt. Eine Änderung an einer Komponente erreicht alle gleichzeitig, und eine neue Anwendung hinzuzufügen heißt, eine Seite aus vorhandenen Bausteinen zusammenzusetzen.\n\nDie Demo unten enthält jede Seite vollständig auf Spanisch, Französisch und Englisch: Scrolle innerhalb des Rahmens, um sie ganz zu sehen, wechsle die Sprache über die Auswahl und nutze Menü, Slider und Buttons wie auf der echten Website. Die Namen der Rezensenten sowie Fotos und Kontaktdaten des Vertriebsteams sind unkenntlich gemacht."
       }
     }
   }

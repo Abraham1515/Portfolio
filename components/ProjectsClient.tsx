@@ -55,8 +55,8 @@ export default function ProjectsClient({
   const locale = useLocale()
 
   const visible = projects.filter((p) => !p.hidden && inScope(p, scope))
-  /** Archived work is still reachable by tag; unlisted work never is */
-  const searchable = projects.filter((p) => !p.unlisted && inScope(p, scope))
+  /** Archived work is still reachable by tag */
+  const searchable = projects.filter((p) => inScope(p, scope))
   const hasPractice = searchable.some((p) => p.practice)
 
   /** Every other tag in use, so no technology is left without a filter */

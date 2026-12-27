@@ -63,12 +63,6 @@ export interface Project {
   gallery?: string[]
   screenshots?: string[]
   hidden?: boolean
-  /**
-   * Stronger than `hidden`: never surfaces anywhere in the UI, not even through
-   * a tag filter, and its copy is stripped from the client bundle. For work that
-   * has a shareable URL but must not be discoverable.
-   */
-  unlisted?: boolean
   /** Small exercise built to practise a technology, not a shipped product */
   practice?: boolean
   imageScale?: number
@@ -347,39 +341,6 @@ export const projects: Project[] = [
     demoLink: 'https://app-clima-beta-three.vercel.app/',
     tags: ['React', 'JavaScript', 'Vite'],
   },
-  {
-    id: 'dropson-web',
-    hidden: true,
-    title: 'Dropson',
-    description:
-      'Corporate website for Dropson built with WordPress + Kadence. Professional presentation, accessibility, and easy content management.',
-    category: 'development',
-    image: '/assets/Projects/dropson.png',
-    demoLink: 'https://dropson.es',
-    tags: ['WordPress', 'Web'],
-  },
-  {
-    id: 'hiking-routes',
-    hidden: true,
-    title: 'Hiking Routes',
-    description:
-      'PHP web platform for discovering, sharing, and managing hiking routes. Community-driven content with a focus on simplicity and usability.',
-    category: 'development',
-    image: '/assets/Projects/hik.png',
-    ghLink: 'https://github.com/Abraham1515/Hiking-routes',
-    tags: ['PHP', 'Web'],
-  },
-  {
-    id: 'veredict',
-    hidden: true,
-    title: 'Veredict',
-    description:
-      'Android quiz game built in Unity combining trivia with interactive minigames. Focus on engagement, progression, and replayability.',
-    category: 'development',
-    image: '/assets/Projects/v.png',
-    ghLink: 'https://github.com/Abraham1515/Veredict',
-    tags: ['Unity', 'C#', 'Android'],
-  },
 
   // ── Branding / Design ─────────────────────────────────────────────────────────
   {
@@ -449,108 +410,6 @@ export const projects: Project[] = [
           '/assets/Projects/biocomercio/menu-states.jpg',
           '/assets/Projects/biocomercio/footer.jpg',
         ],
-      },
-    ],
-  },
-  {
-    id: 'dropson-platform',
-    // Kept out of the grid until he is actively job hunting; the detail page is
-    // unlisted and noindexed rather than deleted, so the link can be shared.
-    hidden: true,
-    unlisted: true,
-    title: 'Landings Center',
-    description:
-      'Internal marketing platform designed and built end-to-end: lead capture, contact database, CRM pipeline, landing builder, email templates and campaign analytics.',
-    category: 'ux-ui',
-    categories: ['development'],
-    image: '/assets/Projects/dropson-platform/screens/dashboard.webp',
-    logo: '/assets/Design/dropson.png',
-    tags: ['Figma', 'React', 'UX/UI', 'Product'],
-    sections: [
-      { kind: 'ux-ui', key: 'problem', narrativeEyebrow: true },
-      { kind: 'ux-ui', key: 'decision', narrativeEyebrow: true },
-      { kind: 'ux-ui', key: 'tension', narrativeEyebrow: true },
-      {
-        kind: 'ux-ui',
-        key: 'platform',
-        narrativeEyebrow: true,
-        // No gallery: the demo above already walks through every screen
-        demo: 'landings-center',
-      },
-    ],
-  },
-  {
-    id: 'dropson-marketing',
-    // Same treatment as Landings Center: out of the grid, reachable only by link
-    hidden: true,
-    unlisted: true,
-    title: 'Dropson Marketing',
-    description:
-      'Internal AI marketing suite: SEO articles for WordPress, technical diagrams, image and video generation, voice-over, brochures, lead cleaning and document translation in one hub.',
-    category: 'ux-ui',
-    categories: ['development'],
-    image: '/assets/Projects/dropson-marketing/screens/home.webp',
-    logo: '/assets/Design/dropson.png',
-    tags: ['React', 'Generative AI', 'UX/UI', 'Product'],
-    sections: [
-      { kind: 'ux-ui', key: 'problem', narrativeEyebrow: true },
-      { kind: 'ux-ui', key: 'decision', narrativeEyebrow: true },
-      { kind: 'ux-ui', key: 'tension', narrativeEyebrow: true },
-      {
-        kind: 'ux-ui',
-        key: 'platform',
-        narrativeEyebrow: true,
-        demo: 'dropson-marketing',
-      },
-    ],
-  },
-  {
-    id: 'dropson-zonapro',
-    // Same treatment as Landings Center: out of the grid, reachable only by link
-    hidden: true,
-    unlisted: true,
-    title: 'Zona Pro',
-    description:
-      'B2B portal for installers and distributors: EMI sizing calculators, training videos, technical documentation, an AI assistant and an admin panel with permissions and usage analytics.',
-    category: 'ux-ui',
-    categories: ['development'],
-    image: '/assets/Projects/dropson-zonapro/screens/home.webp',
-    logo: '/assets/Design/dropson.png',
-    tags: ['React', 'B2B', 'UX/UI', 'Product'],
-    sections: [
-      { kind: 'ux-ui', key: 'problem', narrativeEyebrow: true },
-      { kind: 'ux-ui', key: 'decision', narrativeEyebrow: true },
-      { kind: 'ux-ui', key: 'tension', narrativeEyebrow: true },
-      {
-        kind: 'ux-ui',
-        key: 'platform',
-        narrativeEyebrow: true,
-        demo: 'dropson-zonapro',
-      },
-    ],
-  },
-  {
-    id: 'dropson-react',
-    // Same treatment as Landings Center: out of the grid, reachable only by link
-    hidden: true,
-    unlisted: true,
-    title: 'Dropson Web',
-    description:
-      "Migration of Dropson's corporate website from WordPress + Kadence to React: the same brand and content on custom components, with an applications slider, interactive charts, technical forms and three languages.",
-    category: 'development',
-    categories: ['ux-ui'],
-    image: '/assets/Projects/dropson-react/screens/cover.webp',
-    logo: '/assets/Design/dropson.png',
-    tags: ['React', 'WordPress migration', 'Web', 'UX/UI'],
-    sections: [
-      { kind: 'ux-ui', key: 'problem', narrativeEyebrow: true },
-      { kind: 'ux-ui', key: 'decision', narrativeEyebrow: true },
-      { kind: 'ux-ui', key: 'tension', narrativeEyebrow: true },
-      {
-        kind: 'ux-ui',
-        key: 'platform',
-        narrativeEyebrow: true,
-        demo: 'dropson-react',
       },
     ],
   },
@@ -763,6 +622,3 @@ export function hasDetailPage(project: Project): boolean {
       project.figma
   )
 }
-
-/** Ids that must never reach the client bundle or any listing */
-export const unlistedIds = projects.filter((p) => p.unlisted).map((p) => p.id)

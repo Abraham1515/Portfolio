@@ -3,7 +3,6 @@
     "home": "Accueil",
     "work": "Travaux",
     "about": "À propos",
-    "resume": "CV",
     "contact": "Contact",
     "development": "Développement",
     "design": "Design"
@@ -68,11 +67,6 @@
     "interest_nature": "Explorer la nature",
     "interest_father": "Père d'un enfant"
   },
-  "resume": {
-    "heading": "CV",
-    "download": "Télécharger le CV",
-    "print": "Imprimer"
-  },
   "project_detail": {
     "prototype": "Prototype interactif",
     "prototype_hint": "Parcourez la démo comme dans l'application réelle.",
@@ -108,9 +102,6 @@
     "examen-test-pnb": "Examen Test PNB est une application mobile Flutter conçue pour préparer l'examen officiel du PNB (Patrón de Navegación Básica) en Espagne. Disponible sur Android et iOS — gratuite avec publicités, avec une option Premium à paiement unique.\n\nL'application propose plus de 400 questions issues du banque officielle de l'examen, réparties sur les 7 thèmes du programme. Elle inclut des tests illimités, des flashcards interactives sur le balisage, les signaux COLREG et la terminologie nautique, un manuel complet illustré avec images et schémas, un simulateur d'examen réel avec 40 questions aléatoires et minuterie, un suivi des erreurs pour identifier les points faibles, et un fonctionnement entièrement hors ligne.\n\nLa version gratuite couvre tout le contenu avec publicités. Le plan Premium (5,99 €, paiement unique) supprime les publicités et offre un accès à vie avec les mises à jour incluses.\n\nDéveloppée avec Flutter pour une expérience native fluide sur les deux plateformes.",
     "todo-app": "Todo-App est une liste de tâches à l'esthétique Windows 95, développée avec React.\n\nElle permet d'ajouter, de compléter et de supprimer des tâches dans une interface nostalgique qui recrée fidèlement l'aspect du système d'exploitation classique : fenêtres, boutons et typographie compris.\n\nUn petit projet ludique axé sur le détail de l'interface et une structure de composants soignée.",
     "app-clima": "App-Clima est une application de recherche météo à l'interface moderne et épurée, développée avec React.\n\nIl suffit de saisir une ville pour voir instantanément sa météo actuelle, avec une mise en page claire et responsive.\n\nUn projet compact centré sur la consommation d'une API météo, la gestion des états asynchrones et une expérience utilisateur fluide.",
-    "dropson-web": "Site web d'entreprise pour Dropson, développé avec WordPress et Kadence. Présentation professionnelle, accessibilité et gestion de contenu simplifiée.",
-    "hiking-routes": "Plateforme web en PHP pour découvrir, partager et gérer des itinéraires de randonnée. Contenu participatif axé sur la simplicité et l'utilisabilité.",
-    "veredict": "Jeu de quiz Android développé sous Unity, combinant trivial et mini-jeux interactifs. Engagement, progression et rejouabilité.",
     "spanish-food": "Projet de branding pour une entreprise de produits gastronomiques espagnols aux États-Unis.",
     "panaghia": "Branding pour une confiserie et café à Alcantarilla, Murcie. Inspiré du sens du nom : artisanat, élégance et qualité premium.",
     "manolhigos": "Branding pour un producteur de figues d'Almoharín, Estrémadure. Langage visuel artisanal et intemporel mettant en valeur l'origine et la qualité.",
@@ -137,11 +128,7 @@
     "ingelanz": "Branding pour une entreprise d'ingénierie verte à Lanzarote. Durabilité, expertise technique et responsabilité environnementale.",
     "iscalis": "Branding pour un cabinet d'avocats. Identité épurée et contemporaine transmettant professionnalisme et confiance.",
     "la-vieja-calle": "Branding pour un restaurant. Identité classique et premium inspirée de la cuisine traditionnelle et de la gastronomie raffinée.",
-    "lunn": "Branding pour un laboratoire dentaire. Identité moderne et professionnelle mettant en avant la précision et la confiance.",
-    "dropson-platform": "Plateforme marketing interne conçue et développée de bout en bout : capture de leads, base de contacts, pipeline CRM, créateur de landing pages, modèles d’emails et analytique de campagnes. En production et utilisée quotidiennement.",
-    "dropson-marketing": "Suite marketing interne à base d'IA, conçue et développée de bout en bout : articles SEO pour WordPress, schémas techniques, génération d'images et de vidéos, voix off, brochures, nettoyage de leads et traduction de documents dans un seul hub.",
-    "dropson-zonapro": "Portail B2B pour installateurs et distributeurs, conçu et développé de bout en bout : calculateurs de dimensionnement EMI, formations vidéo, documentation technique, assistant IA et panneau d'administration avec permissions et analytique d'usage.",
-    "dropson-react": "Migration du site corporate de Dropson de WordPress + Kadence vers React : la même marque et le même contenu, désormais sur des composants sur mesure, avec un slider d'applications, des graphiques interactifs, des formulaires techniques et trois langues."
+    "lunn": "Branding pour un laboratoire dentaire. Identité moderne et professionnelle mettant en avant la précision et la confiance."
   },
   "project_sections": {
     "biocomercio": {
@@ -152,94 +139,6 @@
       "uxui": {
         "title": "De l'identité à une boutique que l'on parcourt",
         "body": "Sur cette base, l'e-commerce complet conçu dans Figma : accueil, liste, fiche produit, recettes et pages institutionnelles. La navigation est un composant avec ses propres états : les menus s'ouvrent vraiment et chaque lien mène à son écran. Ci-dessous, vous pouvez parcourir les pages complètes, telles qu’elles ont été conçues."
-      }
-    },
-    "dropson-platform": {
-      "problem": {
-        "eyebrow": "Le défi",
-        "title": "Une landing toutes les deux semaines",
-        "body": "Les landing pages de Dropson tournaient sous WordPress. Sur le papier cela fonctionnait ; en pratique, chaque campagne passait par le développement : monter la page, brancher le formulaire, exporter les contacts à la main, recouper les résultats dans un tableur.\n\nLe rythme réel était d’une landing toutes les deux semaines. Le marketing ne pouvait pas tester une idée sans mobiliser la semaine de quelqu’un d’autre, alors ils ont cessé d’en proposer. L’outil n’était pas cassé : il était lent, et cette lenteur dévorait les idées avant qu’elles ne sortent."
-      },
-      "decision": {
-        "eyebrow": "La décision",
-        "title": "Troquer le vélo contre la voiture",
-        "body": "J’ai proposé de quitter WordPress et de tout reconstruire en React avec Supabase derrière. Ce n’était pas une préférence technique : sous WordPress, chaque amélioration signifiait un plugin de plus et une dépendance de plus, et le plafond était déjà visible. Avec notre propre base, je pouvais concevoir le parcours entier — de la landing au lead, du lead à la campagne, de la campagne à la donnée — au lieu d’assembler les pièces des autres.\n\nJe l’ai défendu en sachant que j’assumais les deux moitiés, la conception et la construction. C’est l’avantage de venir des deux disciplines : rien à traduire à personne, rien à négocier sur la faisabilité. Deux mois plus tard, c’était en production."
-      },
-      "tension": {
-        "eyebrow": "La tension",
-        "title": "Vite, sans droit à l’erreur",
-        "body": "Dropson traite l’eau industrielle. C’est un domaine étroit où il faut parler avec justesse : une affirmation mal calibrée sur un traitement n’est pas une coquille marketing, c’est un problème avec la réglementation européenne. Publier plus vite était la partie facile ; publier plus vite sans perdre en rigueur, non.\n\nLa plateforme n’écrit donc pas les textes de zéro. Elle s’appuie sur des modèles déjà validés, et l’assistant IA duplique et traduit ce contenu approuvé vers la langue de chaque marché au lieu de l’inventer. La vitesse vient de ne pas refaire le travail, pas d’abaisser le niveau d’exigence."
-      },
-      "platform": {
-        "eyebrow": "Le résultat",
-        "title": "D’une toutes les deux semaines à trois ou quatre par semaine",
-        "body": "Landings Center réunit tout le cycle au même endroit : créer la landing, capter le lead, le classer dans un pipeline CRM, conserver des audiences réutilisables, composer le modèle d’email, lancer la campagne et mesurer le résultat. Quinze sections que le marketing utilise chaque jour sans passer par moi.\n\nL’équipe est passée d’une landing toutes les deux semaines à trois ou quatre par semaine : environ sept fois plus, à effectif constant. L’adoption a été organique — je l’ai proposé, la direction a validé, et le marketing y a vu l’intérêt tout seul — et le périmètre continue de s’élargir.\n\nLa démo ci-dessous est le produit réel, et elle se parcourt. Les données sont floutées pour préserver la confidentialité."
-      }
-    },
-    "dropson-marketing": {
-      "problem": {
-        "eyebrow": "Le défi",
-        "title": "Beaucoup de contenu, une petite équipe",
-        "body": "Le marketing chez Dropson, c'est quelques personnes pour un catalogue technique et plusieurs marchés. Chaque semaine, les mêmes besoins revenaient : des articles de blog en espagnol, français et anglais, des photos produit en situation, des vidéos courtes pour les réseaux, des voix off, des brochures pour les salons, des schémas d'installation pour l'équipe commerciale et des listes de leads LinkedIn issues de Phantom Buster, pleines de doublons.\n\nChaque élément sortait d'un outil différent — un chat d'IA générique, Canva, un éditeur vidéo, un traducteur, un tableur — et aucun ne connaissait les produits. Le résultat était lent, coûteux dès qu'il fallait passer par une agence et, dans un secteur technique, risqué : une IA générique invente des données avec beaucoup d'aplomb."
-      },
-      "decision": {
-        "eyebrow": "La décision",
-        "title": "Un outil par tâche, un seul endroit",
-        "body": "Plutôt que de chercher une suite qui ferait tout à moitié, j'ai proposé un hub interne avec un outil pensé pour chaque tâche concrète du service : WordPress AI Writer et Wordpress Genius pour le blog, Schémas techniques, Image Generator, Video Generator et Video Studio, Voix off, Brochure Studio, Lead Cleaner et Document Translator.\n\nTous partagent les comptes, les rôles et les fournisseurs d'IA configurés depuis un seul panneau d'administration, et s'appuient sur les mêmes bases de connaissances produit. Je l'ai prototypé et développé avec Lovable sur les modèles de Google (Gemini, Imagen, Veo et Gemini TTS), ce qui m'a permis d'itérer outil par outil avec une équipe qui les utilisait dès le premier jour."
-      },
-      "tension": {
-        "eyebrow": "La tension",
-        "title": "Une IA qui aide sans rien inventer",
-        "body": "Générer vite est facile ; générer quelque chose de publiable dans un secteur réglementé, non. Chaque outil a donc son propre garde-fou. Genius rédige à partir de bases de connaissances validées par l'équipe technique. Schémas techniques ne dessine pas avec l'IA : il assemble des pièces calibrées sur une grille. Document Translator applique un glossaire obligatoire et conserve la mise en page d'origine. Lead Cleaner dédoublonne en local avant de classer selon un profil cible rédigé en langage naturel.\n\nLe coût est aussi visible avant de cliquer : le storyboard estime le prix de chaque vidéo et Video Studio affiche les dépenses de chaque projet. L'IA accélère ; les décisions restent à l'équipe."
-      },
-      "platform": {
-        "eyebrow": "Le résultat",
-        "title": "Dix outils, un même flux",
-        "body": "Dropson Marketing réunit dans un seul hub le cycle de contenu du service : de l'article SEO exporté vers WordPress avec images et métadonnées, au schéma d'installation, à la brochure de salon, au spot avec acteurs générés et sa voix off, à la traduction pour chaque marché et à la liste de leads prête pour la prospection.\n\nLa démo ci-dessous est l'application réelle et se parcourt en cliquant. Les textes des formulaires sont des exemples, les données des comptes sont floutées et aucune génération n'a été lancée pour réaliser les captures."
-      }
-    },
-    "dropson-zonapro": {
-      "problem": {
-        "eyebrow": "Le défi",
-        "title": "L'installateur décide sur le chantier",
-        "body": "Celui qui choisit un système anticalcaire pour une installation réelle n'est pas le client final : c'est l'installateur, ou le distributeur qui le fournit. Et il décide vite, sur le chantier ou au téléphone, avec des questions très concrètes : quel modèle pour ce débit, comment il se monte, où trouver la fiche technique dans sa langue.\n\nJusque-là, ces informations étaient dispersées entre des PDF envoyés par e-mail, des vidéos isolées et des appels à l'équipe technique. Chaque question passait par une personne, et chaque nouveau marché multipliait le problème."
-      },
-      "decision": {
-        "eyebrow": "La décision",
-        "title": "Un espace professionnel, pas un site de plus",
-        "body": "J'ai proposé un espace privé pensé uniquement pour le professionnel, sur invitation, avec des permissions par utilisateur et par distributeur. On y trouve des calculateurs qui dimensionnent l'équipement selon la réglementation et les données de l'installation — eau chaude sanitaire, douches collectives, piscines et tours de refroidissement —, Dropson Academy et ses formations vidéo, DropsonBOX avec la documentation technique et commerciale classée par langue, et un assistant virtuel qui répond sur les produits.\n\nTout partage le même compte, le même sélecteur de langue et le même panneau d'administration, où l'on inscrit un visiteur de salon en quelques secondes, où l'on choisit les modules visibles par chacun et où l'on publie les annonces de nouveautés."
-      },
-      "tension": {
-        "eyebrow": "La tension",
-        "title": "De l'autonomie sans perdre la rigueur technique",
-        "body": "Rendre l'installateur autonome ne doit pas le faire se tromper davantage. Les calculateurs ne devinent donc pas : ils appliquent les débits de la norme HS4, les coefficients de simultanéité et la fenêtre de performance réelle de chaque équipement selon la dureté de l'eau. L'assistant ne répond qu'à partir d'une base de connaissances vectorisée issue de la documentation validée, et les nouveaux modules sortent d'abord en bêta, visibles par les seuls administrateurs.\n\nEt ce qui ne se mesure pas ne s'améliore pas : l'analytique d'usage montre quels modules sont ouverts, quels calculs aboutissent à un rapport et quels utilisateurs ont besoin d'accompagnement."
-      },
-      "platform": {
-        "eyebrow": "Le résultat",
-        "title": "Du calcul au rapport, dans la langue de l'installateur",
-        "body": "Zona Pro réunit en un seul accès tout ce dont le professionnel a besoin pour prescrire un équipement Dropson : le dimensionner, comprendre son installation, télécharger sa fiche et poser ses questions à l'assistant, en plusieurs langues. Pour Dropson, c'est aussi un canal mesurable avec ses distributeurs, avec un programme de fidélité (Elite) qui récompense les installations enregistrées.\n\nLa démo ci-dessous est l'application réelle et se parcourt en cliquant. Les projets des calculateurs sont des exemples, et les noms, e-mails et visages des utilisateurs et clients sont floutés."
-      }
-    },
-    "dropson-react": {
-      "problem": {
-        "eyebrow": "Le défi",
-        "title": "Récent, mais déjà à court",
-        "body": "Le site précédent datait de 2024 : je l'avais monté sous WordPress avec Kadence, et il figure aussi dans ce portfolio. Il remplissait son rôle, mais chaque modification passait par le constructeur visuel, chaque nouvelle fonction était un plugin de plus à maintenir et à mettre à jour, et les pages produit, qui devraient se ressembler, avaient fini par diverger section après section.\n\nCe dont le site avait besoin n'était plus de mettre en page plus vite : c'étaient des éléments qu'un thème WordPress ne propose pas d'office, comme une courbe de débit qui se lit au survol, un formulaire qui recueille les données techniques d'une installation ou un schéma du filtre qu'on explore en cliquant."
-      },
-      "decision": {
-        "eyebrow": "La décision",
-        "title": "Passer à React sans changer de marque",
-        "body": "J'ai proposé de le refaire en React, en conservant l'identité, les textes et la structure qui fonctionnaient déjà. L'en-tête, le pied de page, les fiches d'application et les appels à l'action deviennent des composants partagés : les sept pages produit sont construites avec les mêmes pièces et ne peuvent plus se désaligner.\n\nSur cette base sont arrivées les parties interactives : le slider de l'accueil avec une diapositive par application, le graphique de débit selon la dureté de l'eau pour chaque appareil EMI, le schéma de ce que retient la Canette Filtrante, le formulaire d'étude anticalcaire avec l'inventaire des appareils sanitaires et la page contact avec l'équipe commerciale par marché. Le tout en espagnol, français et anglais."
-      },
-      "tension": {
-        "eyebrow": "La tension",
-        "title": "Refaire sans perdre ce qui fonctionnait",
-        "body": "Une migration ne peut pas coûter de référencement. Les URL produit sont conservées, chaque page garde son propre titre et sa description, et le blog reste sous WordPress, où l'équipe publiait déjà à l'aise : le nouveau site renvoie vers lui au lieu d'imposer la migration de plusieurs années d'articles.\n\nL'autre tension était le poids. Plus d'interaction ne pouvait pas signifier un site plus lent : les images sont servies dans des formats modernes et à la demande, et les vidéos ne se chargent qu'au moment d'être vues."
-      },
-      "platform": {
-        "eyebrow": "Le résultat",
-        "title": "Un petit site qui se parcourt en entier",
-        "body": "Onze pages qui partagent un même système : accueil, entreprise, technologie, cinq applications, la Canette Filtrante, l'étude anticalcaire et le contact. Une modification d'un composant se répercute partout à la fois, et ajouter une application revient à assembler une page avec des pièces qui existent déjà.\n\nLa démo ci-dessous reprend chaque page en entier, en espagnol, en français et en anglais : faites défiler à l'intérieur du cadre pour la voir complète, changez de langue depuis le sélecteur et utilisez le menu, le slider et les boutons comme sur le vrai site. Les noms des auteurs d'avis ainsi que les photos et coordonnées de l'équipe commerciale sont floutés."
       }
     }
   }

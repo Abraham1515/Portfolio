@@ -22,8 +22,7 @@ export function generateStaticParams() {
 }
 
 /**
- * Hidden projects keep a working, shareable URL but stay out of search engines.
- * That is what makes "unlisted" different from "deleted".
+ * Hidden projects keep a working URL but stay out of search engines.
  */
 export async function generateMetadata({
   params: { id },

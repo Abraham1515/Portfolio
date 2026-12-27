@@ -33,3 +33,6 @@ next-env.d.ts
 
 # Raw internal screenshots: contain third-party personal data, never commit
 public/assets/Projects/dropson.eu/
+
+# Local-only copies (CV and its generator): never commit or serve
+/privado/
